@@ -167,6 +167,37 @@
      "descricao": "Comando e trecho da saída da Fase 4 (CA6) e as opções e marcas lidas"
     }
    ]
+  },
+  {
+   "caso": "CT7",
+   "caso_teste_id": "b903b4c8-8840-43b7-948c-595d72dff9f3",
+   "resultado": "aprovado",
+   "observado": "Com 14,00 × 2,70 e Fosco Sempre Limpo: 6,984 L, 2 galões, R$ 379,80. Depois do clique em Rende & Cobre Muito: Tinta necessária 5,820 L com o subtexto 12 m² por litro, por demão; 2 galões de 3,6 L; Custo estimado R$ 319,80; detalhe 2 galões de R$ 159,90. Sobram 1,380 L. Teste da Fase 4 CA7 passou.",
+   "executado_em": "2026-12-16T21:54:35Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null,
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT7.png",
+     "descricao": "Painel Resultado com Rende & Cobre Muito: 5,820 L, 12 m² por litro, 2 galões, R$ 319,80 e sobra de 1,380 L"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H9/CT7-q02.png",
+     "descricao": "Antes: Fosco Sempre Limpo com 6,984 L, 2 galões e R$ 379,80"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT7.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA7) e o painel lido antes e depois"
+    }
+   ]
   }
  ]
 }
