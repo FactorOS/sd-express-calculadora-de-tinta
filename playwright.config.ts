@@ -7,6 +7,7 @@ const executablePath = process.env.CHROMIUM_PATH || undefined;
 export default defineConfig({
   testDir: './e2e',
   fullyParallel: true,
+  workers: process.env.CI ? 2 : 4,
   reporter: [['list']],
   use: {
     baseURL: 'http://localhost:5173',
