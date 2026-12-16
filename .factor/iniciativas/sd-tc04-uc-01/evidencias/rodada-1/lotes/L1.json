@@ -27,6 +27,37 @@
    "criterio_ambiguo": false,
    "duvida_criterio": null,
    "defeito": null
+  },
+  {
+   "caso": "CT2",
+   "caso_teste_id": "02f6e0f4-4095-4392-a441-b24237c9a719",
+   "resultado": "aprovado",
+   "observado": "Antes, com 14,00 × 2,70 e porta 0,80 × 2,10: Porta e janela 2,88 m² e Área a pintar 34,92 m². Depois de trocar a largura da porta para 0: Porta e janela 1,20 m² e Área a pintar 36,60 m² (Tinta 7,320 L, 3 galões, R$ 569,70). Teste da Fase 4 CA2 passou.",
+   "executado_em": "2026-12-16T21:52:58Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT2.png",
+     "descricao": "Largura da porta 0 e painel Resultado com Porta e janela 1,20 m² e Área a pintar 36,60 m²"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H7/CT2-q02.png",
+     "descricao": "Antes: porta 0,80 × 2,10, Porta e janela 2,88 m², Área a pintar 34,92 m²"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT2.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA2) e leituras dos passos"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
   }
  ]
 }
