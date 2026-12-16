@@ -146,6 +146,37 @@
    "criterio_ambiguo": false,
    "duvida_criterio": null,
    "defeito": null
+  },
+  {
+   "caso": "CT13",
+   "caso_teste_id": "24500795-af43-4386-a9d8-20c55d1e33c7",
+   "resultado": "aprovado",
+   "observado": "Porta e janela com largura 0, Fosco Sempre Limpo, 1 demão, paredes 97,30 × 0,37: Área das paredes 36,00 m², Porta e janela 0,00 m², Área a pintar 36,00 m², Tinta necessária 3,600 L; destaque 2 galões de 3,6 L; Custo estimado R$ 379,80; detalhe 2 galões de R$ 189,90. Sobram 3,600 L. Não aparece 1 galão. Teste da Fase 4 CA13 passou.",
+   "executado_em": "2026-12-16T22:29:47Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT13.png",
+     "descricao": "Painel Resultado com 97,30 × 0,37, 1 demão: 3,600 L, 2 galões de 3,6 L e R$ 379,80"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H14/CT13-q03.png",
+     "descricao": "Antes: porta e janela com largura 0 e 1 demão marcada"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT13.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA13) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
   }
  ]
 }
