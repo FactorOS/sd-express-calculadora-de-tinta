@@ -120,6 +120,32 @@
    "criterio_ambiguo": false,
    "duvida_criterio": null,
    "defeito": null
+  },
+  {
+   "caso": "CT12",
+   "caso_teste_id": "3d29ceaa-db22-4c02-91b2-ffd6ce676a5f",
+   "resultado": "aprovado",
+   "observado": "Com 14,00 e 2,70, Fosco Sempre Limpo e 2 demãos: destaque 2 galões de 3,6 L; Custo estimado R$ 379,80; detalhe 2 galões de R$ 189,90. Sobram 0,216 L. Teste da Fase 4 CA12 passou.",
+   "executado_em": "2026-12-16T22:29:45Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT12.png",
+     "descricao": "Painel Resultado com 2 galões de 3,6 L, Custo estimado R$ 379,80 e detalhe Sobram 0,216 L"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT12.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA12) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
   }
  ]
 }
