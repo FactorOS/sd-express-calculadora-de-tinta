@@ -136,6 +136,37 @@
      "descricao": "Comando e trecho da saída da Fase 4 (CA5) e o valor do campo depois de cada tecla"
     }
    ]
+  },
+  {
+   "caso": "CT6",
+   "caso_teste_id": "7b6b0706-cc5f-41a4-8dde-e66a1ca0b982",
+   "resultado": "aprovado",
+   "observado": "A escolha Linha de tinta tem três opções: Rende & Cobre Muito, Fosco Sempre Limpo e Toque Fosco Completo; na abertura só Fosco Sempre Limpo está marcada. Depois do clique em Rende & Cobre Muito, só ela fica marcada (aria-pressed) e Fosco Sempre Limpo deixa de estar. Teste da Fase 4 CA6 passou.",
+   "executado_em": "2026-12-16T21:54:33Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null,
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT6.png",
+     "descricao": "Rende & Cobre Muito marcada e as outras duas linhas sem marca"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H9/CT6-q01.png",
+     "descricao": "Antes: Fosco Sempre Limpo marcada na abertura"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT6.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA6) e as opções e marcas lidas"
+    }
+   ]
   }
  ]
 }
