@@ -208,6 +208,37 @@
    "criterio_ambiguo": false,
    "duvida_criterio": null,
    "defeito": null
+  },
+  {
+   "caso": "CT15",
+   "caso_teste_id": "50ac6ba0-1c0f-4dba-9766-5bb5b99fa419",
+   "resultado": "aprovado",
+   "observado": "Antes: Toque Fosco Completo e 2 demãos com 7,760 L, 3 galões, R$ 659,70, sobra 3,040 L. Só com o clique em 3 demãos, a Tinta necessária passou a 11,640 L em 12,3 ms (performance.now); painel com 4 galões de 3,6 L, R$ 879,60 e 4 galões de R$ 219,90. Sobram 2,760 L. Teste da Fase 4 CA15 passou.",
+   "executado_em": "2026-12-16T22:29:50Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT15.png",
+     "descricao": "Painel Resultado depois do clique em 3 demãos: 11,640 L, 4 galões, R$ 879,60, sobra 2,760 L"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H15/CT15-q02.png",
+     "descricao": "Antes: Toque Fosco Completo e 2 demãos com 7,760 L, 3 galões, R$ 659,70 e sobra 3,040 L"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT15.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA15) e o estado da tela lido em cada passo, com o tempo medido"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
   }
  ]
 }
