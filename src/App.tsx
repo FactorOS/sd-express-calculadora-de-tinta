@@ -5,12 +5,17 @@ import '@fontsource/work-sans/600.css';
 import '@fontsource/work-sans/700.css';
 import './estilos/base.css';
 import './estilos/cartao.css';
+import './estilos/painel.css';
 import { CartaoMedidas } from './componentes/CartaoMedidas';
+import { PainelResultado } from './componentes/PainelResultado';
+import { CATALOGO } from './dominio/catalogo';
+import { calcular } from './dominio/calculo';
 import { useEstadoCalculadora } from './estado/useEstadoCalculadora';
 
-/** TelaCalculadora: a única tela (RN1, ADR2). */
+/** TelaCalculadora: a única tela (RN1, ADR2). O resultado é derivado no render, sem botão de calcular (RN15). */
 export default function App() {
   const { estado, mudarMedida, escolherLinha, escolherDemaos, limpar } = useEstadoCalculadora();
+  const resultado = calcular(estado, CATALOGO);
   return (
     <main className="conteudo">
       <div className="colunas">
@@ -21,6 +26,7 @@ export default function App() {
           onDemaos={escolherDemaos}
           onLimpar={limpar}
         />
+        <PainelResultado resultado={resultado} />
       </div>
     </main>
   );
