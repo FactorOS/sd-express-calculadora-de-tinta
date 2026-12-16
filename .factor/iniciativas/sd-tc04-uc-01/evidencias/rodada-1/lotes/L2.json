@@ -1,0 +1,37 @@
+{
+ "lote": "L2",
+ "volta": 0,
+ "casos": [
+  {
+   "caso": "CT8",
+   "caso_teste_id": "3b5c50ae-4719-49be-a00d-404f3d5b1c6f",
+   "resultado": "aprovado",
+   "observado": "Na abertura, a escolha Demãos oferece 1, 2 e 3, com 2 marcada. Depois do clique em 1: só 1 marcada (aria-pressed), 2 e 3 sem marca; nenhuma outra opção. Teste da Fase 4 CA8 passou.",
+   "executado_em": "2026-12-16T22:29:39Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT8.png",
+     "descricao": "Demãos com 1 marcada e 2 e 3 sem marca"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H10/CT8-q01.png",
+     "descricao": "Antes: Demãos 1, 2 e 3, com 2 marcada"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT8.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA8) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  }
+ ]
+}
