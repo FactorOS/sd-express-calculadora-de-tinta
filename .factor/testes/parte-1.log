@@ -1,0 +1,64 @@
+
+> sd-express-calculadora-de-tinta@0.1.0 test:all
+> npm test && npm run test:e2e
+
+
+> sd-express-calculadora-de-tinta@0.1.0 test
+> vitest run
+
+
+ RUN  v2.1.9 /root/construcao/sd-express-calculadora-de-tinta
+
+ ✓ src/dominio/calculo.test.ts (27 tests) 9ms
+ ✓ src/componentes/PainelResultado.test.tsx (3 tests) 326ms
+ ✓ src/estado/nadaGuardado.test.tsx (3 tests) 209ms
+ ✓ src/dominio/medidas.test.ts (18 tests) 5ms
+ ✓ src/estado/useEstadoCalculadora.test.tsx (3 tests) 18ms
+ ✓ src/dominio/formatacao.test.ts (8 tests) 4ms
+ ✓ src/dominio/catalogo.test.ts (4 tests) 4ms
+ ✓ src/componentes/CartaoMedidas.test.tsx (2 tests) 147ms
+ ✓ src/componentes/Cabecalho.test.tsx (1 test) 27ms
+
+ Test Files  9 passed (9)
+      Tests  69 passed (69)
+   Start at  21:40:38
+   Duration  6.34s (transform 188ms, setup 794ms, collect 342ms, tests 750ms, environment 2.82s, prepare 479ms)
+
+
+> sd-express-calculadora-de-tinta@0.1.0 test:e2e
+> playwright test
+
+
+Running 28 tests using 2 workers
+
+  ✓   2 [chromium] › e2e/medidas-e-escolhas.spec.ts:14:1 › CA3: digitar 9, 9, vírgula, 9 e 9 deixa 99,99 no campo (921ms)
+  ✓   1 [chromium] › e2e/medidas-e-escolhas.spec.ts:22:1 › CA4: 1, 2, vírgula, 5, a, vírgula, 3 e 4 deixa 12,53 no campo (1.0s)
+  ✓   3 [chromium] › e2e/medidas-e-escolhas.spec.ts:31:1 › CA5: 1, 0 e 0 na altura das paredes deixa 10 no campo (684ms)
+  ✓   4 [chromium] › e2e/medidas-e-escolhas.spec.ts:41:1 › CA6: a linha oferece exatamente três opções e Rende & Cobre Muito fica escolhida (691ms)
+  ✓   5 [chromium] › e2e/medidas-e-escolhas.spec.ts:57:1 › CA8: as demãos oferecem só 1, 2 e 3; 1 fica escolhida e 2 deixa de estar (608ms)
+  ✓   6 [chromium] › e2e/medidas-e-escolhas.spec.ts:69:1 › CA9: ao abrir, paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos (584ms)
+  ✓   8 [chromium] › e2e/nada-guardado.spec.ts:28:1 › CA22: recarregar a página volta à abertura, sem nenhum valor informado antes (999ms)
+  ✓   7 [chromium] › e2e/medidas-e-escolhas.spec.ts:77:1 › CA21: Limpar volta a Fosco Sempre Limpo, 2 demãos, paredes vazias, porta 0,80 × 2,10 e janela 1,20 × 1,00 (1.1s)
+  ✓  10 [chromium] › e2e/nada-guardado.spec.ts:48:1 › CA24: o exemplo conferido mostra o resultado sem pedir login, conta, senha ou dado pessoal (715ms)
+  ✓   9 [chromium] › e2e/nada-guardado.spec.ts:36:1 › CA23: fechar a aba e abrir a página de novo volta à abertura (1.4s)
+  ✓  11 [chromium] › e2e/resultado.spec.ts:28:1 › CA1: 14,00 e 2,70 nas paredes mostram área a pintar de 34,92 m², com porta e janela descontadas (617ms)
+  ✓  12 [chromium] › e2e/resultado.spec.ts:38:1 › CA2: largura da porta 0 passa porta e janela a 1,20 m² e área a pintar a 36,60 m² (722ms)
+  ✓  13 [chromium] › e2e/resultado.spec.ts:46:1 › CA7: Rende & Cobre Muito mostra 5,820 L, 2 galões, R$ 319,80 e sobra de 1,380 L (796ms)
+  ✓  14 [chromium] › e2e/resultado.spec.ts:57:1 › CA10: paredes 14,00 × 2,70 mostram 37,80 m², 2,88 m² e 34,92 m² (760ms)
+  ✓  15 [chromium] › e2e/resultado.spec.ts:65:1 › CA11: Fosco Sempre Limpo e 2 demãos mostram tinta necessária de 6,984 L (703ms)
+  ✓  16 [chromium] › e2e/resultado.spec.ts:71:1 › CA12: mostra 2 galões de 3,6 L, custo de R$ 379,80 e sobra de 0,216 L (723ms)
+  ✓  17 [chromium] › e2e/resultado.spec.ts:78:1 › CA13: 97,30 × 0,37 com 1 demão mostra 2 galões e R$ 379,80, não 1 galão (900ms)
+  ✓  18 [chromium] › e2e/resultado.spec.ts:89:1 › CA14: escolher Toque Fosco Completo mostra em menos de 1 s 7,760 L, 3 galões, R$ 659,70 e sobra de 3,040 L (792ms)
+  ✓  19 [chromium] › e2e/resultado.spec.ts:105:1 › CA15: escolher 3 demãos mostra em menos de 1 s 11,640 L, 4 galões, R$ 879,60 e sobra de 2,760 L (899ms)
+  ✓  20 [chromium] › e2e/resultado.spec.ts:121:1 › CA16: números em formato brasileiro (37,80 m², 2,88 m², 34,92 m², 6,984 L, 0,216 L, R$ 379,80) (707ms)
+  ✓  21 [chromium] › e2e/resultado.spec.ts:131:1 › CA17: ao abrir, com paredes vazias, nenhum valor aparece e a tela pede as paredes (574ms)
+  ✓  23 [chromium] › e2e/resultado.spec.ts:147:1 › CA19: paredes 1,00 × 1,00 com porta e janela de abertura mostram o aviso de porta e janela (696ms)
+  ✓  22 [chromium] › e2e/resultado.spec.ts:138:1 › CA18: altura das paredes 0 some com os valores e mostra o pedido das paredes (882ms)
+  ✓  24 [chromium] › e2e/resultado.spec.ts:154:1 › CA20: paredes 1,68 × 1,00 iguais à porta 0,80 × 2,10 (janela 0) mostram o aviso de porta e janela (728ms)
+  ✓  25 [chromium] › e2e/tela.spec.ts:98:1 › CA25: no estado de abertura a tela tem os blocos, campos, rótulos, escolhas, aviso e Limpar de M2 (984ms)
+  ✓  26 [chromium] › e2e/tela.spec.ts:116:1 › CA26: com 14,00 × 2,70 a tela tem os blocos, campos, rótulos, escolhas, itens de resultado e Limpar de M1 (956ms)
+  ✓  27 [chromium] › e2e/tela.spec.ts:149:1 › T1-S01, T1-S02, T1-S03 (ADR8): clicar no logotipo, no menu, em Fale com a gente e em Início não muda a página (785ms)
+  ✓  28 [chromium] › e2e/tela.spec.ts:168:1 › T1-S11 (ADR7): mudar a altura para 0 troca só o painel; campos e escolhas continuam (454ms)
+
+  28 passed (12.5s)
+exit=0
