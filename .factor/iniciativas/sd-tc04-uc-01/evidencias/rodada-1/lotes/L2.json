@@ -291,6 +291,37 @@
    "criterio_ambiguo": false,
    "duvida_criterio": null,
    "defeito": null
+  },
+  {
+   "caso": "CT18",
+   "caso_teste_id": "98af5d92-663b-4e1f-8c3d-45e9ee9af2af",
+   "resultado": "aprovado",
+   "observado": "Com 14,00 e 2,70 o resultado aparecia (6,984 L, 2 galões, R$ 379,80). Depois de trocar a altura das paredes para 0: o painel mostra só Resultado e a mensagem Informe o comprimento total e a altura das paredes para ver o resultado.; nenhum valor; os campos continuam com 14,00 e 0. Teste da Fase 4 CA18 passou.",
+   "executado_em": "2026-12-16T22:29:55Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT18.png",
+     "descricao": "Altura das paredes 0 e o painel só com a mensagem pedindo as paredes"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H17/CT18-q02.png",
+     "descricao": "Antes: 14,00 × 2,70 com o resultado (6,984 L, 2 galões, R$ 379,80)"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT18.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA18) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
   }
  ]
 }
