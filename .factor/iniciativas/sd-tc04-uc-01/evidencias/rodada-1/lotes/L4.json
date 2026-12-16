@@ -1,0 +1,61 @@
+{
+ "lote": "L4",
+ "volta": 0,
+ "casos": [
+  {
+   "caso": "CT25",
+   "caso_teste_id": "3bcbb301-516f-415a-b7ae-a4f908e2da44",
+   "resultado": "reprovado",
+   "observado": "No Chromium a 1440 px, estado de abertura: paredes vazias com o texto de ajuda 0,00 em #999999 (a partir de x 179 e x 484), porta 0,80 × 2,10 e janela 1,20 × 1,00 em #000000; digitar 1 some com o 0,00 sem mensagem de erro; painel Resultado de x 821 a 1303 e y 312 a 476, fundo #f7f7f7, borda 1 px #e8e8e8, só com Resultado e a mensagem em #666666 em duas linhas (a 1ª termina em para), borda inferior 40 px abaixo da 2ª linha e #ffffff abaixo. Com 14,00 × 2,70 e altura 0, só o painel troca para a mensagem, 14,00 e 0 continuam nos campos e Rende & Cobre Muito e 1 demão ficam destacados. T1-S11-L1 difere: fora das duas regiões, a captura não é igual a M2 em linhas de 1 e 2 px: sublinhado do item ativo em x 831 a 970 (M2 830 a 969), borda direita da 3ª pílula da linha em x 755 (M2 756) e divisores do cartão em y 573, 718 e 863 (M2 574, 719 e 864). As outras 11 linhas conferem. Teste da Fase 4 CA25: 1 passed.",
+   "executado_em": "2026-12-16T22:52:11Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT25.png",
+     "descricao": "Tela no estado de abertura no Chromium a 1440 × 1160: paredes com 0,00 e painel só com a mensagem"
+    },
+    {
+     "tipo": "print",
+     "caminho": "prints/CT25-T1-S11.png",
+     "descricao": "T1-S11: M2 (esquerda) e a captura (direita), lado a lado, reduzidas à metade"
+    },
+    {
+     "tipo": "print",
+     "caminho": "prints/CT25-T1-S12.png",
+     "descricao": "T1-S12: campos das paredes em M2 (acima) e na captura (abaixo)"
+    },
+    {
+     "tipo": "print",
+     "caminho": "prints/CT25-T1-S13.png",
+     "descricao": "T1-S13: painel Resultado com a mensagem em M2 (acima) e na captura (abaixo)"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H21/CT25-q04.png",
+     "descricao": "Com 14,00 e altura 0: painel com a mensagem e os campos com 14,00 e 0"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT25-estilo.json",
+     "descricao": "Valor computado e medida em pixels de cada linha T1-S11 a T1-S13, na captura e em M2"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT25.txt",
+     "descricao": "Comando e saída do teste da Fase 4 (CA25) e o resumo linha a linha"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": [
+    "DF1",
+    "DF2",
+    "DF3"
+   ]
+  }
+ ]
+}
