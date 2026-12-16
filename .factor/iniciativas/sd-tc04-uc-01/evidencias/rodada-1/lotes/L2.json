@@ -177,6 +177,37 @@
    "criterio_ambiguo": false,
    "duvida_criterio": null,
    "defeito": null
+  },
+  {
+   "caso": "CT14",
+   "caso_teste_id": "2fc16823-0400-4986-8d9d-df5a89cf3864",
+   "resultado": "aprovado",
+   "observado": "Antes: 6,984 L, 2 galões, R$ 379,80, sobra 0,216 L. Nenhum botão com o texto Calcular na tela (botões: 3 de linha, 3 de demãos e LIMPAR). Só com o clique em Toque Fosco Completo, a Tinta necessária passou a 7,760 L em 8,7 ms (performance.now); painel com 3 galões de 3,6 L, R$ 659,70 e 3 galões de R$ 219,90. Sobram 3,040 L. Teste da Fase 4 CA14 passou.",
+   "executado_em": "2026-12-16T22:29:49Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT14.png",
+     "descricao": "Painel Resultado depois do clique em Toque Fosco Completo: 7,760 L, 3 galões, R$ 659,70, sobra 3,040 L"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H15/CT14-q02.png",
+     "descricao": "Antes: Fosco Sempre Limpo com 6,984 L, 2 galões, R$ 379,80 e sobra 0,216 L"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT14.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA14) e o estado da tela lido em cada passo, com o tempo medido"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
   }
  ]
 }
