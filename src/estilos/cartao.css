@@ -1,0 +1,156 @@
+/* Cartão Medidas do cômodo (T1-S04, T1-S05, T1-S06, T1-S12) */
+.cartao {
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  background: #ffffff;
+  padding: 27px 28px 28px;
+}
+
+.cartao__titulo {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 30px;
+  color: var(--texto);
+}
+
+.escolha {
+  margin-top: 20px;
+}
+
+.escolha--demaos {
+  margin-top: 24px;
+  padding-bottom: 23px;
+  border-bottom: 1px solid var(--borda);
+}
+
+.escolha__rotulo {
+  display: block;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 20px;
+  color: var(--texto-medio);
+}
+
+.escolha__opcoes {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.pilula {
+  height: 40px;
+  padding: 0 20px;
+  border: 1px solid var(--borda-campo);
+  border-radius: 20px;
+  background: #ffffff;
+  color: var(--texto-forte);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.pilula--escolhida {
+  border: 2px solid var(--laranja);
+  padding: 0 19px;
+  color: var(--laranja);
+  font-weight: 600;
+}
+
+.pilula--demao {
+  width: 56px;
+  padding: 0;
+}
+
+.grupo {
+  border: 0;
+  margin: 0;
+  padding: 21px 0 19px;
+  min-width: 0;
+  border-bottom: 1px solid var(--borda);
+}
+
+.grupo:last-of-type {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.grupo__titulo {
+  float: left;
+  width: 100%;
+  padding: 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 22px;
+  color: var(--texto);
+}
+
+.grupo__campos {
+  clear: both;
+  display: grid;
+  grid-template-columns: 289px 290px;
+  column-gap: 16px;
+  padding-top: 12px;
+}
+
+.campo__rotulo {
+  display: block;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--texto-medio);
+  margin-bottom: 6px;
+}
+
+.campo__caixa {
+  position: relative;
+}
+
+.campo__entrada {
+  display: block;
+  width: 100%;
+  height: 44px;
+  padding: 0 32px 0 12px;
+  border: 1px solid var(--borda-campo);
+  border-radius: var(--raio);
+  background: #ffffff;
+  color: var(--texto);
+  font-size: 15px;
+  line-height: 20px;
+  outline-offset: 0;
+}
+
+.campo__entrada::placeholder {
+  color: var(--texto-claro);
+  opacity: 1;
+}
+
+.campo__unidade {
+  position: absolute;
+  right: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  line-height: 1;
+  color: var(--texto-claro);
+  pointer-events: none;
+}
+
+.limpar {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 28px;
+}
+
+.limpar__botao {
+  width: 114px;
+  height: 44px;
+  border: 1px solid var(--laranja);
+  border-radius: var(--raio);
+  background: #ffffff;
+  color: var(--laranja);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
