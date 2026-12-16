@@ -32,6 +32,37 @@
    "criterio_ambiguo": false,
    "duvida_criterio": null,
    "defeito": null
+  },
+  {
+   "caso": "CT20",
+   "caso_teste_id": "3bf955b1-e68b-4dea-882d-3e0fc883c254",
+   "resultado": "aprovado",
+   "observado": "Com a largura da janela 0 (altura 1,00), porta 0,80 × 2,10 e paredes 1,68 × 1,00, o painel Resultado mostra só \"Resultado\" e a mensagem \"A porta e a janela somam mais que as paredes. Revise as medidas.\"; nenhum valor de resultado, nem área a pintar zero. Teste da Fase 4 CA20 passou.",
+   "executado_em": "2026-12-16T22:36:11Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT20.png",
+     "descricao": "Paredes 1,68 × 1,00, janela com largura 0 e o painel Resultado só com a mensagem de porta e janela"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H18/CT20-q02.png",
+     "descricao": "Antes: largura da janela 0, porta 0,80 × 2,10 e paredes vazias"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT20.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA20) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
   }
  ]
 }
