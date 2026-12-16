@@ -110,6 +110,32 @@
      "descricao": "Comando e trecho da saída da Fase 4 (CA4) e o valor do campo depois de cada tecla"
     }
    ]
+  },
+  {
+   "caso": "CT5",
+   "caso_teste_id": "93fdb30f-d971-43f8-aa80-18de88396e8e",
+   "resultado": "aprovado",
+   "observado": "Teclas 1, 0, 0 no campo Altura das paredes vazio: o valor passa por 1 e 10 e continua 10 depois do terceiro dígito; o campo mostra 10, sem 10,00. Teste da Fase 4 CA5 passou.",
+   "executado_em": "2026-12-16T21:53:44Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null,
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT5.png",
+     "descricao": "Campo Altura das paredes com 10"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT5.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA5) e o valor do campo depois de cada tecla"
+    }
+   ]
   }
  ]
 }
