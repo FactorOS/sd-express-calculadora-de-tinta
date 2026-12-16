@@ -94,6 +94,32 @@
    "criterio_ambiguo": false,
    "duvida_criterio": null,
    "defeito": null
+  },
+  {
+   "caso": "CT11",
+   "caso_teste_id": "d9a2ef51-75da-45a8-ae92-1eb02bb86d55",
+   "resultado": "aprovado",
+   "observado": "Com 14,00 e 2,70, Fosco Sempre Limpo e 2 demãos marcadas: Tinta necessária 6,984 L (subtexto 10 m² por litro, por demão). Teste da Fase 4 CA11 passou.",
+   "executado_em": "2026-12-16T22:29:44Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT11.png",
+     "descricao": "Painel Resultado com Fosco Sempre Limpo · 2 demãos e Tinta necessária 6,984 L"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT11.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA11) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
   }
  ]
 }
