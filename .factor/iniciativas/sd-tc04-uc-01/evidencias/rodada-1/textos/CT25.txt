@@ -1,0 +1,39 @@
+CT25 · CA25 · rodada-1 · lote L4
+Repositório sd-express-calculadora-de-tinta, branch factor/sd-tc04-uc-01-202612161820, commit f1629c29d23df15816cd528c3d8bec7fdfdf9442
+Aplicação: npm ci; npm run dev (Vite em http://localhost:5173). Navegador: Chromium do sistema (/usr/bin/chromium-browser, HeadlessChrome), viewport 1440 × 1160, sem fullPage.
+Especificação de tela 80d34e71 (M2 tela-calculadora-vazia.png); método: mesmo método do CT26: captura a 1440 × 1160, valores computados e pixels medidos na captura e em M2 pelo mesmo script
+
+$ CHROMIUM_PATH=/usr/bin/chromium-browser npx playwright test -g "CA25:"   (teste da Fase 4, apoio)
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › e2e/tela.spec.ts:98:1 › CA25: no estado de abertura a tela tem os blocos, campos, rótulos, escolhas, aviso e Limpar de M2 (771ms)
+
+  1 passed (1.8s)
+
+Linha a linha (esperado | medido na captura | conclusão):
+- T1-S11-L1 [DIFERE] esperado: diferença entre os dois estados só em x 178 a 514, y 670 a 684 e x 821 a 1304, y 397 a 896; fora disso igual a M1 e às linhas de T1-S01 a T1-S06 e T1-S08
+    captura: {"diferenca_M1_M2_fora_das_regioes(px,>40)": [0, null], "caixa_diferenca_captura_vazia_x_preenchida": [178, 1303, 396, 895], "diferenca_captura_fora_das_regioes(px)": [6, [941, 1059, 396, 396]], "linhas_de_T1-S01_a_T1-S06_no_estado_vazio": {"sublinhado_y110": [[831, 970]], "pilula3_borda_direita_y438": [755], "divisores_x400": [[312, 312], [573, 573], [718, 718], [863, 863], [1089, 1089]]}, "mesmas_linhas_em_M2": {"sublinhado_y110": [[830, 969]], "pilula3_borda_direita_y438": [756], "divisores_x400": [[312, 312], [574, 574], [719, 719], [864, 864], [1089, 1089]]}}
+    conclusão: a diferença entre os estados vazio e preenchido fica nas duas regiões (6 px em y 396, x 941 a 1059, são o topo do texto do destaque, 1 px acima da região; texto, dentro da precisão); fora delas, a captura vazia repete as diferenças de linha medidas no CT26: sublinhado x 831 a 970 (M2 830 a 969), 3ª pílula termina em x 755 (M2 756), divisores do cartão em y 573, 718 e 863 (M2 574, 719 e 864)
+- T1-S11-L2 [confere] esperado: com 14,00 × 2,70, altura 0: só o painel troca o resultado pela mensagem; campos, linha e demãos mantêm o estado; nova escolha destacada
+    captura: {"painel_altura_0": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado.", "campos": {"comprimentoParedes": "14,00", "alturaParedes": "0", "larguraPorta": "0,80", "alturaPorta": "2,10", "larguraJanela": "1,20", "alturaJanela": "1,00"}, "escolhas": ["Rende & Cobre Muito=false", "Fosco Sempre Limpo=true", "Toque Fosco Completo=false", "1=false", "2=true", "3=false"], "diferenca_tela_preenchida_x_altura0_fora_do_painel_e_do_campo_altura": [0, null], "depois_Rende_e_1_demao": {"painel": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o re
+- T1-S12-L1 [confere] esperado: 0,00 como texto de ajuda nos dois campos das paredes, vazios
+    captura: ["[value=][placeholder=0,00]", "[value=][placeholder=0,00]"]
+- T1-S12-L2 [confere] esperado: #999999, a partir de x 179 e x 484, y 671 a 682, algarismos 10 px
+    captura: {"captura": [[179, 207, 672, 683], [484, 512, 672, 683]], "M2": [[179, 208, 671, 682], [484, 513, 671, 682]], "cor_texto_de_ajuda": ["rgb(153, 153, 153)", "rgb(153, 153, 153)"]}
+- T1-S12-L3 [confere] esperado: 0,80 e 2,10 na porta; 1,20 e 1,00 na janela, em #000000
+    captura: [["[value=0,80][placeholder=]", "rgb(0, 0, 0)"], ["[value=2,10][placeholder=]", "rgb(0, 0, 0)"], ["[value=1,20][placeholder=]", "rgb(0, 0, 0)"], ["[value=1,00][placeholder=]", "rgb(0, 0, 0)"]]
+- T1-S12-L4 [confere] esperado: nenhum valor digitado; o 0,00 some ao digitar; nenhuma mensagem de erro
+    captura: {"digitar_1": {"valor": "1", "placeholderShown": false, "alertas": 0, "textoCartao": "Paredes\nComprimento total das paredes\nm\nAltura das paredes\nm", "painel": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado."}, "apagar": {"valor": "", "placeholderShown": true, "painel": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado."}}
+- T1-S13-L1 [confere] esperado: x 821 a 1303, y 312 a 476; fundo #f7f7f7, borda 1 px #e8e8e8
+    captura: {"captura": [[[821, 821], [1303, 1303]], [[312, 312], [476, 476]], "#f7f7f7"], "M2": [[[821, 821], [1303, 1303]], [[312, 312], [476, 476]], "#f7f7f7"], "computado": {"rect": [821, 312, 1304, 477], "backgroundColor": "rgb(247, 247, 247)", "borderTopWidth": "1px", "borderTopColor": "rgb(232, 232, 232)"}}
+- T1-S13-L2 [confere] esperado: Resultado igual a M1 (#000000, x 851, y 348 a 363)
+    captura: {"captura": [852, 946, 348, 361], "M2": [851, 946, 348, 362], "texto": "Resultado", "cor": "rgb(0, 0, 0)"}
+    conclusão: texto: a medida da captura e a de M2 pelo mesmo método diferem em até 1 px (borda do glifo suavizada); M2 mede 851, 348 a 362 e a captura 852, 348 a 361
+- T1-S13-L3 [confere] esperado: Informe o comprimento total e a altura das paredes para ver o resultado.
+    captura: "Informe o comprimento total e a altura das paredes para ver o resultado."
+- T1-S13-L4 [confere] esperado: #666666, I com 10 px (y 405 a 414), duas linhas: 1ª termina em para (x 851 a 1269, y 404 a 417), 2ª ver o resultado. (x 849 a 962, y 426 a 436)
+    captura: {"captura": {"linha1": [852, 1269, 404, 417], "linha2": [850, 962, 426, 436], "I": [852, 856, 405, 414]}, "M2": {"linha1": [851, 1269, 404, 417], "linha2": [850, 962, 426, 436], "I": [851, 856, 405, 414]}, "cor": "rgb(102, 102, 102)", "fontSize": "15px"}
+- T1-S13-L5 [confere] esperado: borda inferior em y 476, 40 px abaixo da 2ª linha; abaixo #ffffff até y 1159
+    captura: {"borda_inferior": [[476, 476]], "fim_2a_linha": 436, "pixels_nao_brancos_abaixo_do_painel": 0, "scrollHeight": 1160}
+- T1-S13-L6 [confere] esperado: nenhum destaque, linha da seleção, item, traço, custo ou detalhe no painel
+    captura: ["h2.painel__titulo:Resultado", "p.aviso:Informe o comprimento total e a altura das paredes para ver o resultado."]

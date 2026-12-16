@@ -1,0 +1,327 @@
+{
+ "lote": "L2",
+ "volta": 0,
+ "casos": [
+  {
+   "caso": "CT8",
+   "caso_teste_id": "3b5c50ae-4719-49be-a00d-404f3d5b1c6f",
+   "resultado": "aprovado",
+   "observado": "Na abertura, a escolha Demãos oferece 1, 2 e 3, com 2 marcada. Depois do clique em 1: só 1 marcada (aria-pressed), 2 e 3 sem marca; nenhuma outra opção. Teste da Fase 4 CA8 passou.",
+   "executado_em": "2026-12-16T22:29:39Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT8.png",
+     "descricao": "Demãos com 1 marcada e 2 e 3 sem marca"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H10/CT8-q01.png",
+     "descricao": "Antes: Demãos 1, 2 e 3, com 2 marcada"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT8.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA8) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT9",
+   "caso_teste_id": "34ec55c5-34eb-4f8e-8ebc-7065a4cec9f0",
+   "resultado": "aprovado",
+   "observado": "Na janela nova: Comprimento total e Altura das paredes vazios (valor ''), Largura e Altura da porta 0,80 e 2,10, Largura e Altura da janela 1,20 e 1,00; linha Fosco Sempre Limpo marcada; 2 demãos marcadas. Teste da Fase 4 CA9 passou.",
+   "executado_em": "2026-12-16T22:29:41Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT9.png",
+     "descricao": "Topo da tela recém-aberta: paredes com 0,00 só como texto de ajuda, Fosco Sempre Limpo e 2 demãos marcadas"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H11/CT9-q02.png",
+     "descricao": "Mesma tela rolada: porta 0,80 e 2,10, janela 1,20 e 1,00"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT9.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA9) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT10",
+   "caso_teste_id": "ce511414-83a9-4b87-b926-34b1004e89bb",
+   "resultado": "aprovado",
+   "observado": "Com 14,00 e 2,70 e porta e janela de abertura: Área das paredes 37,80 m² (14,00 m × 2,70 m), Porta e janela 2,88 m², Área a pintar 34,92 m². Teste da Fase 4 CA10 passou.",
+   "executado_em": "2026-12-16T22:29:42Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT10.png",
+     "descricao": "Painel Resultado com 14,00 × 2,70: Área das paredes 37,80 m², Porta e janela 2,88 m², Área a pintar 34,92 m²"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H12/CT10-q02.png",
+     "descricao": "Só o comprimento 14,00: o painel ainda pede as paredes"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT10.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA10) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT11",
+   "caso_teste_id": "d9a2ef51-75da-45a8-ae92-1eb02bb86d55",
+   "resultado": "aprovado",
+   "observado": "Com 14,00 e 2,70, Fosco Sempre Limpo e 2 demãos marcadas: Tinta necessária 6,984 L (subtexto 10 m² por litro, por demão). Teste da Fase 4 CA11 passou.",
+   "executado_em": "2026-12-16T22:29:44Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT11.png",
+     "descricao": "Painel Resultado com Fosco Sempre Limpo · 2 demãos e Tinta necessária 6,984 L"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT11.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA11) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT12",
+   "caso_teste_id": "3d29ceaa-db22-4c02-91b2-ffd6ce676a5f",
+   "resultado": "aprovado",
+   "observado": "Com 14,00 e 2,70, Fosco Sempre Limpo e 2 demãos: destaque 2 galões de 3,6 L; Custo estimado R$ 379,80; detalhe 2 galões de R$ 189,90. Sobram 0,216 L. Teste da Fase 4 CA12 passou.",
+   "executado_em": "2026-12-16T22:29:45Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT12.png",
+     "descricao": "Painel Resultado com 2 galões de 3,6 L, Custo estimado R$ 379,80 e detalhe Sobram 0,216 L"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT12.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA12) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT13",
+   "caso_teste_id": "24500795-af43-4386-a9d8-20c55d1e33c7",
+   "resultado": "aprovado",
+   "observado": "Porta e janela com largura 0, Fosco Sempre Limpo, 1 demão, paredes 97,30 × 0,37: Área das paredes 36,00 m², Porta e janela 0,00 m², Área a pintar 36,00 m², Tinta necessária 3,600 L; destaque 2 galões de 3,6 L; Custo estimado R$ 379,80; detalhe 2 galões de R$ 189,90. Sobram 3,600 L. Não aparece 1 galão. Teste da Fase 4 CA13 passou.",
+   "executado_em": "2026-12-16T22:29:47Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT13.png",
+     "descricao": "Painel Resultado com 97,30 × 0,37, 1 demão: 3,600 L, 2 galões de 3,6 L e R$ 379,80"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H14/CT13-q03.png",
+     "descricao": "Antes: porta e janela com largura 0 e 1 demão marcada"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT13.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA13) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT14",
+   "caso_teste_id": "2fc16823-0400-4986-8d9d-df5a89cf3864",
+   "resultado": "aprovado",
+   "observado": "Antes: 6,984 L, 2 galões, R$ 379,80, sobra 0,216 L. Nenhum botão com o texto Calcular na tela (botões: 3 de linha, 3 de demãos e LIMPAR). Só com o clique em Toque Fosco Completo, a Tinta necessária passou a 7,760 L em 8,7 ms (performance.now); painel com 3 galões de 3,6 L, R$ 659,70 e 3 galões de R$ 219,90. Sobram 3,040 L. Teste da Fase 4 CA14 passou.",
+   "executado_em": "2026-12-16T22:29:49Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT14.png",
+     "descricao": "Painel Resultado depois do clique em Toque Fosco Completo: 7,760 L, 3 galões, R$ 659,70, sobra 3,040 L"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H15/CT14-q02.png",
+     "descricao": "Antes: Fosco Sempre Limpo com 6,984 L, 2 galões, R$ 379,80 e sobra 0,216 L"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT14.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA14) e o estado da tela lido em cada passo, com o tempo medido"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT15",
+   "caso_teste_id": "50ac6ba0-1c0f-4dba-9766-5bb5b99fa419",
+   "resultado": "aprovado",
+   "observado": "Antes: Toque Fosco Completo e 2 demãos com 7,760 L, 3 galões, R$ 659,70, sobra 3,040 L. Só com o clique em 3 demãos, a Tinta necessária passou a 11,640 L em 12,3 ms (performance.now); painel com 4 galões de 3,6 L, R$ 879,60 e 4 galões de R$ 219,90. Sobram 2,760 L. Teste da Fase 4 CA15 passou.",
+   "executado_em": "2026-12-16T22:29:50Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT15.png",
+     "descricao": "Painel Resultado depois do clique em 3 demãos: 11,640 L, 4 galões, R$ 879,60, sobra 2,760 L"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H15/CT15-q02.png",
+     "descricao": "Antes: Toque Fosco Completo e 2 demãos com 7,760 L, 3 galões, R$ 659,70 e sobra 3,040 L"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT15.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA15) e o estado da tela lido em cada passo, com o tempo medido"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT16",
+   "caso_teste_id": "844e8000-b7a0-44e8-8636-ec06e698f180",
+   "resultado": "aprovado",
+   "observado": "Com 14,00 e 2,70: Área das paredes 37,80 m², Porta e janela 2,88 m², Área a pintar 34,92 m², Tinta necessária 6,984 L, Custo estimado R$ 379,80, detalhe Sobram 0,216 L: vírgula decimal em todos, áreas com 2 casas e m², litros com 3 casas e L, custo com R$ e 2 casas. Teste da Fase 4 CA16 passou.",
+   "executado_em": "2026-12-16T22:29:52Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT16.png",
+     "descricao": "Painel Resultado com 37,80 m², 2,88 m², 34,92 m², 6,984 L, R$ 379,80 e Sobram 0,216 L"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT16.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA16) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT17",
+   "caso_teste_id": "2d16abb2-340b-402f-b83a-30f6ad9a45d9",
+   "resultado": "aprovado",
+   "observado": "Na janela nova, com as paredes vazias, o painel mostra só Resultado e a mensagem Informe o comprimento total e a altura das paredes para ver o resultado.; nenhum galão, área, tinta, custo ou sobra. Teste da Fase 4 CA17 passou.",
+   "executado_em": "2026-12-16T22:29:54Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT17.png",
+     "descricao": "Painel Resultado na abertura, só com a mensagem pedindo as paredes"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT17.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA17) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT18",
+   "caso_teste_id": "98af5d92-663b-4e1f-8c3d-45e9ee9af2af",
+   "resultado": "aprovado",
+   "observado": "Com 14,00 e 2,70 o resultado aparecia (6,984 L, 2 galões, R$ 379,80). Depois de trocar a altura das paredes para 0: o painel mostra só Resultado e a mensagem Informe o comprimento total e a altura das paredes para ver o resultado.; nenhum valor; os campos continuam com 14,00 e 0. Teste da Fase 4 CA18 passou.",
+   "executado_em": "2026-12-16T22:29:55Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT18.png",
+     "descricao": "Altura das paredes 0 e o painel só com a mensagem pedindo as paredes"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H17/CT18-q02.png",
+     "descricao": "Antes: 14,00 × 2,70 com o resultado (6,984 L, 2 galões, R$ 379,80)"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT18.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA18) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+$ CHROMIUM_PATH=/usr/bin/chromium-browser npm run test:e2e
+commit: f1629c29d23df15816cd528c3d8bec7fdfdf9442
+saída completa: saidas/sd-express-calculadora-de-tinta-1.txt
+
+Trecho literal da saída da Fase 4 (CA3:):
+  ✓   2 [chromium] › e2e/medidas-e-escolhas.spec.ts:14:1 › CA3: digitar 9, 9, vírgula, 9 e 9 deixa 99,99 no campo (1.1s)
+  28 passed (14.4s)
+
+Passos no navegador (Chromium 1440x720, 2026-12-16T21:53:41Z):
+[
+ {
+  "acao": "abrir http://localhost:5173 (1440x720)",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "",
+    "Altura das paredes": "",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado."
+  }
+ },
+ {
+  "acao": "teclas 9 9 , 9 9 no comprimento total",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "99,99",
+    "Altura das paredes": "",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado."
+  }
+ }
+]

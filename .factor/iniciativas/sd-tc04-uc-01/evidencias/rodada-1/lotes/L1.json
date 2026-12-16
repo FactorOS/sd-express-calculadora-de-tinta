@@ -1,0 +1,203 @@
+{
+ "lote": "L1",
+ "volta": 0,
+ "casos": [
+  {
+   "caso": "CT1",
+   "caso_teste_id": "7e0d731a-51c3-4dd7-aa8e-c34c392fee1f",
+   "resultado": "aprovado",
+   "observado": "Com 14,00 e 2,70 digitados, os campos das paredes mostram 14,00 e 2,70 e o painel Resultado mostra Área das paredes 37,80 m², Porta e janela 2,88 m² (descontadas da área) e Área a pintar 34,92 m². Teste da Fase 4 CA1 passou.",
+   "executado_em": "2026-12-16T21:52:29Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT1.png",
+     "descricao": "Campos das paredes com 14,00 e 2,70 e painel Resultado com 37,80 m², 2,88 m² e 34,92 m²"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT1.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA1) e leituras dos passos"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT2",
+   "caso_teste_id": "02f6e0f4-4095-4392-a441-b24237c9a719",
+   "resultado": "aprovado",
+   "observado": "Antes, com 14,00 × 2,70 e porta 0,80 × 2,10: Porta e janela 2,88 m² e Área a pintar 34,92 m². Depois de trocar a largura da porta para 0: Porta e janela 1,20 m² e Área a pintar 36,60 m² (Tinta 7,320 L, 3 galões, R$ 569,70). Teste da Fase 4 CA2 passou.",
+   "executado_em": "2026-12-16T21:52:58Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT2.png",
+     "descricao": "Largura da porta 0 e painel Resultado com Porta e janela 1,20 m² e Área a pintar 36,60 m²"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H7/CT2-q02.png",
+     "descricao": "Antes: porta 0,80 × 2,10, Porta e janela 2,88 m², Área a pintar 34,92 m²"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT2.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA2) e leituras dos passos"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT3",
+   "caso_teste_id": "f589a1aa-c7ca-4672-bfc2-dd19466de31b",
+   "resultado": "aprovado",
+   "observado": "Com o campo Comprimento total das paredes vazio, as teclas 9, 9, vírgula, 9 e 9 deixam o campo com 99,99; nenhuma tecla recusada. Teste da Fase 4 CA3 passou.",
+   "executado_em": "2026-12-16T21:53:41Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null,
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT3.png",
+     "descricao": "Campo Comprimento total das paredes com 99,99"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT3.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA3) e leituras dos passos"
+    }
+   ]
+  },
+  {
+   "caso": "CT4",
+   "caso_teste_id": "7a7082de-b3bb-4405-8435-1ff3d4261326",
+   "resultado": "aprovado",
+   "observado": "Teclas 1, 2, vírgula, 5, a, vírgula, 3, 4 no campo vazio: o valor passa por 1, 12, 12,, 12,5, fica 12,5 depois da letra a e da segunda vírgula, vai a 12,53 com o 3 e continua 12,53 depois do 4. Campo final 12,53. Teste da Fase 4 CA4 passou.",
+   "executado_em": "2026-12-16T21:53:42Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null,
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT4.png",
+     "descricao": "Campo Comprimento total das paredes com 12,53"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT4.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA4) e o valor do campo depois de cada tecla"
+    }
+   ]
+  },
+  {
+   "caso": "CT5",
+   "caso_teste_id": "93fdb30f-d971-43f8-aa80-18de88396e8e",
+   "resultado": "aprovado",
+   "observado": "Teclas 1, 0, 0 no campo Altura das paredes vazio: o valor passa por 1 e 10 e continua 10 depois do terceiro dígito; o campo mostra 10, sem 10,00. Teste da Fase 4 CA5 passou.",
+   "executado_em": "2026-12-16T21:53:44Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null,
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT5.png",
+     "descricao": "Campo Altura das paredes com 10"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT5.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA5) e o valor do campo depois de cada tecla"
+    }
+   ]
+  },
+  {
+   "caso": "CT6",
+   "caso_teste_id": "7b6b0706-cc5f-41a4-8dde-e66a1ca0b982",
+   "resultado": "aprovado",
+   "observado": "A escolha Linha de tinta tem três opções: Rende & Cobre Muito, Fosco Sempre Limpo e Toque Fosco Completo; na abertura só Fosco Sempre Limpo está marcada. Depois do clique em Rende & Cobre Muito, só ela fica marcada (aria-pressed) e Fosco Sempre Limpo deixa de estar. Teste da Fase 4 CA6 passou.",
+   "executado_em": "2026-12-16T21:54:33Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null,
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT6.png",
+     "descricao": "Rende & Cobre Muito marcada e as outras duas linhas sem marca"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H9/CT6-q01.png",
+     "descricao": "Antes: Fosco Sempre Limpo marcada na abertura"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT6.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA6) e as opções e marcas lidas"
+    }
+   ]
+  },
+  {
+   "caso": "CT7",
+   "caso_teste_id": "b903b4c8-8840-43b7-948c-595d72dff9f3",
+   "resultado": "aprovado",
+   "observado": "Com 14,00 × 2,70 e Fosco Sempre Limpo: 6,984 L, 2 galões, R$ 379,80. Depois do clique em Rende & Cobre Muito: Tinta necessária 5,820 L com o subtexto 12 m² por litro, por demão; 2 galões de 3,6 L; Custo estimado R$ 319,80; detalhe 2 galões de R$ 159,90. Sobram 1,380 L. Teste da Fase 4 CA7 passou.",
+   "executado_em": "2026-12-16T21:54:35Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null,
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT7.png",
+     "descricao": "Painel Resultado com Rende & Cobre Muito: 5,820 L, 12 m² por litro, 2 galões, R$ 319,80 e sobra de 1,380 L"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H9/CT7-q02.png",
+     "descricao": "Antes: Fosco Sempre Limpo com 6,984 L, 2 galões e R$ 379,80"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT7.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA7) e o painel lido antes e depois"
+    }
+   ]
+  }
+ ]
+}

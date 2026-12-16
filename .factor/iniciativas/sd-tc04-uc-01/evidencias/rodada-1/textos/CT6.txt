@@ -1,0 +1,61 @@
+$ CHROMIUM_PATH=/usr/bin/chromium-browser npm run test:e2e
+commit: f1629c29d23df15816cd528c3d8bec7fdfdf9442
+saída completa: saidas/sd-express-calculadora-de-tinta-1.txt
+
+Trecho literal da saída da Fase 4 (CA6:):
+  ✓   4 [chromium] › e2e/medidas-e-escolhas.spec.ts:41:1 › CA6: a linha oferece exatamente três opções e Rende & Cobre Muito fica escolhida (704ms)
+  28 passed (14.4s)
+
+Passos no navegador (Chromium 1440x720, 2026-12-16T21:54:33Z):
+[
+ {
+  "acao": "abrir http://localhost:5173 (1440x720)",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "",
+    "Altura das paredes": "",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado."
+  }
+ },
+ {
+  "acao": "clicar em Rende & Cobre Muito",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "",
+    "Altura das paredes": "",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linha_marcada": [
+    "Rende & Cobre Muito"
+   ],
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado."
+  }
+ }
+]

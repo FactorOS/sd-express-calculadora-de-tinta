@@ -1,0 +1,211 @@
+Comparação das capturas de página inteira (1440 x 1160) com as imagens do protótipo (1440 x 1160), ffmpeg psnr:
+- estado vazio: PSNR médio 29,99 dB
+- estado preenchido (14,00 × 2,70): PSNR médio 24,46 dB
+A conferência linha a linha pelo valor computado é a dos casos CT25 e CT26 (lote L4), ainda sem Execução nesta rodada.
+
+$ CHROMIUM_PATH=/usr/bin/chromium-browser npm run test:e2e
+commit: f1629c29d23df15816cd528c3d8bec7fdfdf9442
+saída completa: saidas/sd-express-calculadora-de-tinta-1.txt
+
+Trecho literal da saída da Fase 4 (CA1:, CA2:, CA3:, CA4:, CA5:, CA6:, CA7:, CA8:, CA9:, CA10:, CA11:, CA12:, CA13:, CA14:, CA15:, CA16:, CA17:, CA18:, CA19:, CA20:, CA21:, CA22:, CA23:, CA24:, CA25:, CA26:):
+  ✓   2 [chromium] › e2e/medidas-e-escolhas.spec.ts:14:1 › CA3: digitar 9, 9, vírgula, 9 e 9 deixa 99,99 no campo (1.1s)
+  ✓   1 [chromium] › e2e/medidas-e-escolhas.spec.ts:22:1 › CA4: 1, 2, vírgula, 5, a, vírgula, 3 e 4 deixa 12,53 no campo (1.1s)
+  ✓   3 [chromium] › e2e/medidas-e-escolhas.spec.ts:31:1 › CA5: 1, 0 e 0 na altura das paredes deixa 10 no campo (626ms)
+  ✓   4 [chromium] › e2e/medidas-e-escolhas.spec.ts:41:1 › CA6: a linha oferece exatamente três opções e Rende & Cobre Muito fica escolhida (704ms)
+  ✓   5 [chromium] › e2e/medidas-e-escolhas.spec.ts:57:1 › CA8: as demãos oferecem só 1, 2 e 3; 1 fica escolhida e 2 deixa de estar (709ms)
+  ✓   6 [chromium] › e2e/medidas-e-escolhas.spec.ts:69:1 › CA9: ao abrir, paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos (630ms)
+  ✓   7 [chromium] › e2e/medidas-e-escolhas.spec.ts:77:1 › CA21: Limpar volta a Fosco Sempre Limpo, 2 demãos, paredes vazias, porta 0,80 × 2,10 e janela 1,20 × 1,00 (1.2s)
+  ✓   8 [chromium] › e2e/nada-guardado.spec.ts:28:1 › CA22: recarregar a página volta à abertura, sem nenhum valor informado antes (1.2s)
+  ✓  10 [chromium] › e2e/nada-guardado.spec.ts:48:1 › CA24: o exemplo conferido mostra o resultado sem pedir login, conta, senha ou dado pessoal (810ms)
+  ✓   9 [chromium] › e2e/nada-guardado.spec.ts:36:1 › CA23: fechar a aba e abrir a página de novo volta à abertura (1.6s)
+  ✓  11 [chromium] › e2e/resultado.spec.ts:28:1 › CA1: 14,00 e 2,70 nas paredes mostram área a pintar de 34,92 m², com porta e janela descontadas (771ms)
+  ✓  12 [chromium] › e2e/resultado.spec.ts:38:1 › CA2: largura da porta 0 passa porta e janela a 1,20 m² e área a pintar a 36,60 m² (866ms)
+  ✓  13 [chromium] › e2e/resultado.spec.ts:46:1 › CA7: Rende & Cobre Muito mostra 5,820 L, 2 galões, R$ 319,80 e sobra de 1,380 L (821ms)
+  ✓  14 [chromium] › e2e/resultado.spec.ts:57:1 › CA10: paredes 14,00 × 2,70 mostram 37,80 m², 2,88 m² e 34,92 m² (720ms)
+  ✓  15 [chromium] › e2e/resultado.spec.ts:65:1 › CA11: Fosco Sempre Limpo e 2 demãos mostram tinta necessária de 6,984 L (874ms)
+  ✓  16 [chromium] › e2e/resultado.spec.ts:71:1 › CA12: mostra 2 galões de 3,6 L, custo de R$ 379,80 e sobra de 0,216 L (808ms)
+  ✓  17 [chromium] › e2e/resultado.spec.ts:78:1 › CA13: 97,30 × 0,37 com 1 demão mostra 2 galões e R$ 379,80, não 1 galão (919ms)
+  ✓  18 [chromium] › e2e/resultado.spec.ts:89:1 › CA14: escolher Toque Fosco Completo mostra em menos de 1 s 7,760 L, 3 galões, R$ 659,70 e sobra de 3,040 L (883ms)
+  ✓  19 [chromium] › e2e/resultado.spec.ts:105:1 › CA15: escolher 3 demãos mostra em menos de 1 s 11,640 L, 4 galões, R$ 879,60 e sobra de 2,760 L (878ms)
+  ✓  20 [chromium] › e2e/resultado.spec.ts:121:1 › CA16: números em formato brasileiro (37,80 m², 2,88 m², 34,92 m², 6,984 L, 0,216 L, R$ 379,80) (793ms)
+  ✓  21 [chromium] › e2e/resultado.spec.ts:131:1 › CA17: ao abrir, com paredes vazias, nenhum valor aparece e a tela pede as paredes (522ms)
+  ✓  23 [chromium] › e2e/resultado.spec.ts:147:1 › CA19: paredes 1,00 × 1,00 com porta e janela de abertura mostram o aviso de porta e janela (910ms)
+  ✓  22 [chromium] › e2e/resultado.spec.ts:138:1 › CA18: altura das paredes 0 some com os valores e mostra o pedido das paredes (1.1s)
+  ✓  24 [chromium] › e2e/resultado.spec.ts:154:1 › CA20: paredes 1,68 × 1,00 iguais à porta 0,80 × 2,10 (janela 0) mostram o aviso de porta e janela (1.1s)
+  ✓  25 [chromium] › e2e/tela.spec.ts:98:1 › CA25: no estado de abertura a tela tem os blocos, campos, rótulos, escolhas, aviso e Limpar de M2 (1.4s)
+  ✓  26 [chromium] › e2e/tela.spec.ts:116:1 › CA26: com 14,00 × 2,70 a tela tem os blocos, campos, rótulos, escolhas, itens de resultado e Limpar de M1 (1.2s)
+  28 passed (14.4s)
+
+Leituras por script no navegador:
+{
+ "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.0.0 Safari/537.36",
+ "innerWidth": 1440,
+ "capturas": [
+  "prints/CT29-vazia.png",
+  "prints/CT29-preenchida.png"
+ ]
+}
+
+Passos no navegador (Chromium 1440x720, 2026-12-16T22:37:44Z):
+[
+ {
+  "acao": "abrir a tela no estado vazio",
+  "quadro": null,
+  "estado": {
+   "url": "http://localhost:5173/",
+   "campos": {
+    "Comprimento total das paredes": "",
+    "Altura das paredes": "",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "demaos_oferecidas": [
+    "1",
+    "2",
+    "3"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado.",
+   "valores_resultado_presentes": false,
+   "botoes_na_tela": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo",
+    "1",
+    "2",
+    "3",
+    "LIMPAR"
+   ],
+   "entradas_na_tela": [
+    {
+     "tipo": "text",
+     "rotulo": "Comprimento total das paredes",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura das paredes",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Largura da porta",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura da porta",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Largura da janela",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura da janela",
+     "autocomplete": "off"
+    }
+   ],
+   "campos_senha_email": 0,
+   "textos_login": [],
+   "localStorage_itens": 0,
+   "sessionStorage_itens": 0,
+   "cookies": ""
+  }
+ },
+ {
+  "acao": "preencher 14,00 e 2,70",
+  "quadro": null,
+  "estado": {
+   "url": "http://localhost:5173/",
+   "campos": {
+    "Comprimento total das paredes": "14,00",
+    "Altura das paredes": "2,70",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "demaos_oferecidas": [
+    "1",
+    "2",
+    "3"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\n2 galões de 3,6 L\n\nFosco Sempre Limpo · 2 demãos\n\nÁrea das paredes\n14,00 m × 2,70 m\n37,80 m²\nPorta e janela\ndescontadas da área\n2,88 m²\nÁrea a pintar\n34,92 m²\nTinta necessária\n10 m² por litro, por demão\n6,984 L\nCusto estimado\nR$ 379,80\n\n2 galões de R$ 189,90. Sobram 0,216 L.",
+   "valores_resultado_presentes": true,
+   "botoes_na_tela": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo",
+    "1",
+    "2",
+    "3",
+    "LIMPAR"
+   ],
+   "entradas_na_tela": [
+    {
+     "tipo": "text",
+     "rotulo": "Comprimento total das paredes",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura das paredes",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Largura da porta",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura da porta",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Largura da janela",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura da janela",
+     "autocomplete": "off"
+    }
+   ],
+   "campos_senha_email": 0,
+   "textos_login": [
+    "conta"
+   ],
+   "localStorage_itens": 0,
+   "sessionStorage_itens": 0,
+   "cookies": ""
+  }
+ }
+]

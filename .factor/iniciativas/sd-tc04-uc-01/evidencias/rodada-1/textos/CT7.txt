@@ -1,0 +1,86 @@
+$ CHROMIUM_PATH=/usr/bin/chromium-browser npm run test:e2e
+commit: f1629c29d23df15816cd528c3d8bec7fdfdf9442
+saída completa: saidas/sd-express-calculadora-de-tinta-1.txt
+
+Trecho literal da saída da Fase 4 (CA7:):
+  ✓  13 [chromium] › e2e/resultado.spec.ts:46:1 › CA7: Rende & Cobre Muito mostra 5,820 L, 2 galões, R$ 319,80 e sobra de 1,380 L (821ms)
+  28 passed (14.4s)
+
+Passos no navegador (Chromium 1440x720, 2026-12-16T21:54:35Z):
+[
+ {
+  "acao": "abrir http://localhost:5173 (1440x720)",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "",
+    "Altura das paredes": "",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado."
+  }
+ },
+ {
+  "acao": "digitar 14,00 e 2,70 (Fosco Sempre Limpo)",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "14,00",
+    "Altura das paredes": "2,70",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\n2 galões de 3,6 L\n\nFosco Sempre Limpo · 2 demãos\n\nÁrea das paredes\n14,00 m × 2,70 m\n37,80 m²\nPorta e janela\ndescontadas da área\n2,88 m²\nÁrea a pintar\n34,92 m²\nTinta necessária\n10 m² por litro, por demão\n6,984 L\nCusto estimado\nR$ 379,80\n\n2 galões de R$ 189,90. Sobram 0,216 L."
+  }
+ },
+ {
+  "acao": "clicar em Rende & Cobre Muito",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "14,00",
+    "Altura das paredes": "2,70",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linha_marcada": [
+    "Rende & Cobre Muito"
+   ],
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\n2 galões de 3,6 L\n\nRende & Cobre Muito · 2 demãos\n\nÁrea das paredes\n14,00 m × 2,70 m\n37,80 m²\nPorta e janela\ndescontadas da área\n2,88 m²\nÁrea a pintar\n34,92 m²\nTinta necessária\n12 m² por litro, por demão\n5,820 L\nCusto estimado\nR$ 319,80\n\n2 galões de R$ 159,90. Sobram 1,380 L."
+  }
+ }
+]

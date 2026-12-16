@@ -1,0 +1,265 @@
+{
+ "lote": "L3",
+ "volta": 0,
+ "casos": [
+  {
+   "caso": "CT19",
+   "caso_teste_id": "620d5bfd-d4e8-49ee-8c06-619dec61af6a",
+   "resultado": "aprovado",
+   "observado": "Com 1,00 no comprimento total e 1,00 na altura (porta 0,80 × 2,10 e janela 1,20 × 1,00 de abertura), o painel Resultado mostra só \"Resultado\" e a mensagem \"A porta e a janela somam mais que as paredes. Revise as medidas.\"; nenhum valor de resultado (o bloco valores-resultado não existe). Teste da Fase 4 CA19 passou.",
+   "executado_em": "2026-12-16T22:35:38Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT19.png",
+     "descricao": "Paredes 1,00 × 1,00 e o painel Resultado só com a mensagem de porta e janela"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H18/CT19-q01.png",
+     "descricao": "Antes: abertura com porta 0,80 × 2,10, janela 1,20 × 1,00 e o pedido das paredes"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT19.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA19) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT20",
+   "caso_teste_id": "3bf955b1-e68b-4dea-882d-3e0fc883c254",
+   "resultado": "aprovado",
+   "observado": "Com a largura da janela 0 (altura 1,00), porta 0,80 × 2,10 e paredes 1,68 × 1,00, o painel Resultado mostra só \"Resultado\" e a mensagem \"A porta e a janela somam mais que as paredes. Revise as medidas.\"; nenhum valor de resultado, nem área a pintar zero. Teste da Fase 4 CA20 passou.",
+   "executado_em": "2026-12-16T22:36:11Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT20.png",
+     "descricao": "Paredes 1,68 × 1,00, janela com largura 0 e o painel Resultado só com a mensagem de porta e janela"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H18/CT20-q02.png",
+     "descricao": "Antes: largura da janela 0, porta 0,80 × 2,10 e paredes vazias"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT20.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA20) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT21",
+   "caso_teste_id": "d8001d2a-346c-4734-b0f4-90dcb6a9de90",
+   "resultado": "aprovado",
+   "observado": "Antes do clique: paredes 14,00 e 2,70, porta 1,00 e 2,20, janela 1,50 e 1,20, Toque Fosco Completo e 3 demãos marcadas, painel com 4 galões de 3,6 L. Depois de LIMPAR: paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, só Fosco Sempre Limpo e só 2 marcadas (aria-pressed), painel com o pedido das paredes. Teste da Fase 4 CA21 passou.",
+   "executado_em": "2026-12-16T22:36:13Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT21.png",
+     "descricao": "Depois de LIMPAR: paredes com 0,00 só como texto de ajuda, porta 0,80 e 2,10, janela 1,20 e 1,00, 2 demãos marcadas"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H19/CT21-q05.png",
+     "descricao": "Antes: 14,00 × 2,70, porta 1,00 × 2,20, janela 1,50 × 1,20, Toque Fosco Completo e 3 demãos, com 4 galões"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT21.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA21) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT22",
+   "caso_teste_id": "ebdbaecc-ddd7-4545-973b-a9c4292ecd24",
+   "resultado": "aprovado",
+   "observado": "Antes de recarregar: 14,00 × 2,70, Toque Fosco Completo e 3 demãos, painel com 4 galões de 3,6 L. Depois de recarregar: paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos, painel só com o pedido das paredes; localStorage e sessionStorage com 0 itens e sem cookie. Teste da Fase 4 CA22 passou.",
+   "executado_em": "2026-12-16T22:36:15Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT22.png",
+     "descricao": "Depois de recarregar: paredes vazias, Fosco Sempre Limpo e 2 demãos, painel com o pedido das paredes"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H20/CT22-q03.png",
+     "descricao": "Antes: 14,00 × 2,70, Toque Fosco Completo e 3 demãos, com 4 galões"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT22.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA22) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT23",
+   "caso_teste_id": "49f0790c-6c73-4a45-ad2f-1d80d93758f9",
+   "resultado": "aprovado",
+   "observado": "Antes de fechar a aba: 14,00 × 2,70, Toque Fosco Completo e 3 demãos, painel com 4 galões de 3,6 L. Na aba nova da mesma janela: paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos, painel só com o pedido das paredes; nenhum valor informado reapareceu. Teste da Fase 4 CA23 passou.",
+   "executado_em": "2026-12-16T22:36:18Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT23.png",
+     "descricao": "Aba nova depois de fechar a anterior: paredes vazias, Fosco Sempre Limpo e 2 demãos, painel com o pedido das paredes"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H20/CT23-q03.png",
+     "descricao": "Antes: 14,00 × 2,70, Toque Fosco Completo e 3 demãos, com 4 galões"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT23.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA23) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT24",
+   "caso_teste_id": "8253100d-02f3-4aba-ba5e-4db1eb57a789",
+   "resultado": "aprovado",
+   "observado": "Em todos os passos a tela tem só os seis campos de medida (texto, autocomplete off), os botões das 3 linhas, 1, 2, 3 e LIMPAR; nenhum campo de senha, e-mail ou telefone e nenhum texto de login, senha, cadastro ou dado pessoal. Com 14,00 × 2,70 o painel mostra 2 galões de 3,6 L, 6,984 L, R$ 379,80 e Sobram 0,216 L. Teste da Fase 4 CA24 passou.",
+   "executado_em": "2026-12-16T22:36:20Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT24.png",
+     "descricao": "Resultado do exemplo conferido: 2 galões de 3,6 L, 6,984 L e R$ 379,80, sem nenhum campo de login ou dado pessoal"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H20/CT24-q01.png",
+     "descricao": "Antes: tela recém-aberta, sem login nem pedido de dado pessoal"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT24.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA24) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT27",
+   "caso_teste_id": "5437219b-6fe6-4af6-b7b4-d3bcb8267399",
+   "resultado": "aprovado",
+   "observado": "Com 14,00 × 2,70, porta e janela de abertura: medição 1 (clicar em Toque Fosco Completo) 60,5 ms até 7,760 L; medição 2 (de volta a Fosco Sempre Limpo, clicar em 3 demãos) 32,6 ms até 10,476 L; medição 3 (altura de 2,70 para 2,50) 22,3 ms até 35,00 m² e 6,424 L; medição 4 (altura para 0) 11,5 ms até a mensagem pedindo as paredes. As quatro abaixo de 1000 ms, com os valores novos na tela. Teste da Fase 4 CA14 passou.",
+   "executado_em": "2026-12-16T22:37:36Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT27.txt",
+     "descricao": "As quatro medições (mudança, tempo em ms e painel depois), o painel antes da medição 3 e o comando e trecho da saída da Fase 4 (CA14)"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT28",
+   "caso_teste_id": "cefa1e92-7f7c-4b9c-b679-3f7a5bed9a2a",
+   "resultado": "aprovado",
+   "observado": "A tela tem só seis campos de texto (Comprimento total e Altura das paredes, Largura e Altura da porta, Largura e Altura da janela, autocomplete off) e os botões Rende & Cobre Muito, Fosco Sempre Limpo, Toque Fosco Completo, 1, 2, 3 e LIMPAR: zero campos ou telas de login, zero campos de senha, e-mail, telefone ou dado pessoal. Preenchido 14,00 × 2,70, Toque Fosco Completo e 3 demãos (4 galões): depois de recarregar e depois de fechar a aba e abrir uma nova, a tela volta a paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos, painel com o pedido das paredes; localStorage e sessionStorage com 0 itens e nenhum cookie.",
+   "executado_em": "2026-12-16T22:37:39Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT28.txt",
+     "descricao": "Lista dos campos e botões da tela e as leituras depois de recarregar e depois de reabrir, com o trecho da saída da Fase 4 (CA22, CA23, CA24)"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  },
+  {
+   "caso": "CT29",
+   "caso_teste_id": "aa7b0e32-8487-476e-ad7b-d2c7f9741124",
+   "resultado": "aprovado",
+   "observado": "navigator.userAgent HeadlessChrome/136.0.0.0 (Chromium do sistema) e window.innerWidth 1440. A suíte de aceite (playwright.config só com o projeto Chromium, viewport 1440) roda com 28 passed e 0 failed, CA1 a CA26. As capturas da página inteira a 1440 px, vazia e com 14,00 × 2,70, têm os mesmos blocos, campos, escolhas, painel Resultado e LIMPAR das imagens tela-calculadora-vazia.png e tela-calculadora-preenchida.png, na mesma ordem e posição; a conferência linha a linha pelo valor computado fica para CT25 e CT26 (lote L4), ainda não executados.",
+   "executado_em": "2026-12-16T22:37:42Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT29-comparacao-vazia.png",
+     "descricao": "Lado a lado, a imagem tela-calculadora-vazia.png (esquerda) e a página inteira capturada no Chromium a 1440 px no estado vazio (direita)"
+    },
+    {
+     "tipo": "print",
+     "caminho": "prints/CT29-comparacao-preenchida.png",
+     "descricao": "Lado a lado, a imagem tela-calculadora-preenchida.png (esquerda) e a página inteira capturada no Chromium a 1440 px com 14,00 × 2,70 (direita)"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT29.txt",
+     "descricao": "userAgent e largura lidos por script, o resumo da suíte de aceite no Chromium a 1440 px (saída da Fase 4) e os estados da tela"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  }
+ ]
+}

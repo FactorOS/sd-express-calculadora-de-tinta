@@ -1,0 +1,73 @@
+$ CHROMIUM_PATH=/usr/bin/chromium-browser npm run test:e2e
+commit: f1629c29d23df15816cd528c3d8bec7fdfdf9442
+saída completa: saidas/sd-express-calculadora-de-tinta-1.txt
+
+Trecho literal da saída da Fase 4 (CA5:):
+  ✓   3 [chromium] › e2e/medidas-e-escolhas.spec.ts:31:1 › CA5: 1, 0 e 0 na altura das paredes deixa 10 no campo (626ms)
+  28 passed (14.4s)
+
+Passos no navegador (Chromium 1440x720, 2026-12-16T21:53:44Z):
+[
+ {
+  "acao": "abrir http://localhost:5173 (1440x720)",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "",
+    "Altura das paredes": "",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado."
+  }
+ },
+ {
+  "acao": "tecla 1",
+  "valor": "1"
+ },
+ {
+  "acao": "tecla 0",
+  "valor": "10"
+ },
+ {
+  "acao": "tecla 0",
+  "valor": "10"
+ },
+ {
+  "acao": "fim",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "",
+    "Altura das paredes": "10",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado."
+  }
+ }
+]

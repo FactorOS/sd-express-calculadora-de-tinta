@@ -1,0 +1,248 @@
+$ CHROMIUM_PATH=/usr/bin/chromium-browser npm run test:e2e
+commit: f1629c29d23df15816cd528c3d8bec7fdfdf9442
+saída completa: saidas/sd-express-calculadora-de-tinta-1.txt
+
+Trecho literal da saída da Fase 4 (CA19:):
+  ✓  23 [chromium] › e2e/resultado.spec.ts:147:1 › CA19: paredes 1,00 × 1,00 com porta e janela de abertura mostram o aviso de porta e janela (910ms)
+  28 passed (14.4s)
+
+Passos no navegador (Chromium 1440x720, 2026-12-16T22:35:38Z):
+[
+ {
+  "acao": "abrir http://localhost:5173 (1440x720)",
+  "quadro": "quadros/H18/CT19-q01.png",
+  "estado": {
+   "url": "http://localhost:5173/",
+   "campos": {
+    "Comprimento total das paredes": "",
+    "Altura das paredes": "",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "demaos_oferecidas": [
+    "1",
+    "2",
+    "3"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado.",
+   "valores_resultado_presentes": false,
+   "botoes_na_tela": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo",
+    "1",
+    "2",
+    "3",
+    "LIMPAR"
+   ],
+   "entradas_na_tela": [
+    {
+     "tipo": "text",
+     "rotulo": "Comprimento total das paredes",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura das paredes",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Largura da porta",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura da porta",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Largura da janela",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura da janela",
+     "autocomplete": "off"
+    }
+   ],
+   "campos_senha_email": 0,
+   "textos_login": [],
+   "localStorage_itens": 0,
+   "sessionStorage_itens": 0,
+   "cookies": ""
+  }
+ },
+ {
+  "acao": "digitar 1,00 no Comprimento total das paredes",
+  "quadro": "quadros/H18/CT19-q02.png",
+  "estado": {
+   "url": "http://localhost:5173/",
+   "campos": {
+    "Comprimento total das paredes": "1,00",
+    "Altura das paredes": "",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "demaos_oferecidas": [
+    "1",
+    "2",
+    "3"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado.",
+   "valores_resultado_presentes": false,
+   "botoes_na_tela": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo",
+    "1",
+    "2",
+    "3",
+    "LIMPAR"
+   ],
+   "entradas_na_tela": [
+    {
+     "tipo": "text",
+     "rotulo": "Comprimento total das paredes",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura das paredes",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Largura da porta",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura da porta",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Largura da janela",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura da janela",
+     "autocomplete": "off"
+    }
+   ],
+   "campos_senha_email": 0,
+   "textos_login": [],
+   "localStorage_itens": 0,
+   "sessionStorage_itens": 0,
+   "cookies": ""
+  }
+ },
+ {
+  "acao": "digitar 1,00 na Altura das paredes",
+  "quadro": "quadros/H18/CT19-q03.png",
+  "estado": {
+   "url": "http://localhost:5173/",
+   "campos": {
+    "Comprimento total das paredes": "1,00",
+    "Altura das paredes": "1,00",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "demaos_oferecidas": [
+    "1",
+    "2",
+    "3"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\nA porta e a janela somam mais que as paredes. Revise as medidas.",
+   "valores_resultado_presentes": false,
+   "botoes_na_tela": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo",
+    "1",
+    "2",
+    "3",
+    "LIMPAR"
+   ],
+   "entradas_na_tela": [
+    {
+     "tipo": "text",
+     "rotulo": "Comprimento total das paredes",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura das paredes",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Largura da porta",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura da porta",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Largura da janela",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura da janela",
+     "autocomplete": "off"
+    }
+   ],
+   "campos_senha_email": 0,
+   "textos_login": [],
+   "localStorage_itens": 0,
+   "sessionStorage_itens": 0,
+   "cookies": ""
+  }
+ }
+]

@@ -1,0 +1,93 @@
+$ CHROMIUM_PATH=/usr/bin/chromium-browser npm run test:e2e
+commit: f1629c29d23df15816cd528c3d8bec7fdfdf9442
+saída completa: saidas/sd-express-calculadora-de-tinta-1.txt
+
+Trecho literal da saída da Fase 4 (CA9:):
+  ✓   6 [chromium] › e2e/medidas-e-escolhas.spec.ts:69:1 › CA9: ao abrir, paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos (630ms)
+  28 passed (14.4s)
+
+Passos no navegador (Chromium 1440x720, 2026-12-16T22:29:41Z):
+[
+ {
+  "acao": "abrir http://localhost:5173 numa janela nova (1440x720), topo da página",
+  "quadro": "quadros/H11/CT9-q01.png",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "",
+    "Altura das paredes": "",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "demaos_oferecidas": [
+    "1",
+    "2",
+    "3"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado.",
+   "botoes_na_tela": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo",
+    "1",
+    "2",
+    "3",
+    "LIMPAR"
+   ],
+   "botoes_calcular": 0
+  }
+ },
+ {
+  "acao": "mesma tela, rolada até os campos da porta e da janela",
+  "quadro": "quadros/H11/CT9-q02.png",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "",
+    "Altura das paredes": "",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "demaos_oferecidas": [
+    "1",
+    "2",
+    "3"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado.",
+   "botoes_na_tela": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo",
+    "1",
+    "2",
+    "3",
+    "LIMPAR"
+   ],
+   "botoes_calcular": 0
+  }
+ }
+]

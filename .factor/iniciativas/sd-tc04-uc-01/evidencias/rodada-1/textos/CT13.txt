@@ -1,0 +1,175 @@
+$ CHROMIUM_PATH=/usr/bin/chromium-browser npm run test:e2e
+commit: f1629c29d23df15816cd528c3d8bec7fdfdf9442
+saída completa: saidas/sd-express-calculadora-de-tinta-1.txt
+
+Trecho literal da saída da Fase 4 (CA13:):
+  ✓  17 [chromium] › e2e/resultado.spec.ts:78:1 › CA13: 97,30 × 0,37 com 1 demão mostra 2 galões e R$ 379,80, não 1 galão (919ms)
+  28 passed (14.4s)
+
+Passos no navegador (Chromium 1440x720, 2026-12-16T22:29:47Z):
+[
+ {
+  "acao": "abrir http://localhost:5173 (1440x720)",
+  "quadro": "quadros/H14/CT13-q01.png",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "",
+    "Altura das paredes": "",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "demaos_oferecidas": [
+    "1",
+    "2",
+    "3"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado.",
+   "botoes_na_tela": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo",
+    "1",
+    "2",
+    "3",
+    "LIMPAR"
+   ],
+   "botoes_calcular": 0
+  }
+ },
+ {
+  "acao": "largura da porta 0 e largura da janela 0",
+  "quadro": "quadros/H14/CT13-q02.png",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "",
+    "Altura das paredes": "",
+    "Largura da porta": "0",
+    "Altura da porta": "2,10",
+    "Largura da janela": "0",
+    "Altura da janela": "1,00"
+   },
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "demaos_oferecidas": [
+    "1",
+    "2",
+    "3"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado.",
+   "botoes_na_tela": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo",
+    "1",
+    "2",
+    "3",
+    "LIMPAR"
+   ],
+   "botoes_calcular": 0
+  }
+ },
+ {
+  "acao": "clicar em 1 demão (Fosco Sempre Limpo segue escolhida)",
+  "quadro": "quadros/H14/CT13-q03.png",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "",
+    "Altura das paredes": "",
+    "Largura da porta": "0",
+    "Altura da porta": "2,10",
+    "Largura da janela": "0",
+    "Altura da janela": "1,00"
+   },
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "demaos_oferecidas": [
+    "1",
+    "2",
+    "3"
+   ],
+   "demaos_marcadas": [
+    "1"
+   ],
+   "painel_resultado": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado.",
+   "botoes_na_tela": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo",
+    "1",
+    "2",
+    "3",
+    "LIMPAR"
+   ],
+   "botoes_calcular": 0
+  }
+ },
+ {
+  "acao": "digitar 97,30 e 0,37 nas paredes",
+  "quadro": "quadros/H14/CT13-q04.png",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "97,30",
+    "Altura das paredes": "0,37",
+    "Largura da porta": "0",
+    "Altura da porta": "2,10",
+    "Largura da janela": "0",
+    "Altura da janela": "1,00"
+   },
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "demaos_oferecidas": [
+    "1",
+    "2",
+    "3"
+   ],
+   "demaos_marcadas": [
+    "1"
+   ],
+   "painel_resultado": "Resultado\n\n2 galões de 3,6 L\n\nFosco Sempre Limpo · 1 demão\n\nÁrea das paredes\n97,30 m × 0,37 m\n36,00 m²\nPorta e janela\ndescontadas da área\n0,00 m²\nÁrea a pintar\n36,00 m²\nTinta necessária\n10 m² por litro, por demão\n3,600 L\nCusto estimado\nR$ 379,80\n\n2 galões de R$ 189,90. Sobram 3,600 L.",
+   "botoes_na_tela": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo",
+    "1",
+    "2",
+    "3",
+    "LIMPAR"
+   ],
+   "botoes_calcular": 0
+  }
+ }
+]
