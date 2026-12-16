@@ -229,6 +229,37 @@
    "criterio_ambiguo": false,
    "duvida_criterio": null,
    "defeito": null
+  },
+  {
+   "caso": "CT29",
+   "caso_teste_id": "aa7b0e32-8487-476e-ad7b-d2c7f9741124",
+   "resultado": "aprovado",
+   "observado": "navigator.userAgent HeadlessChrome/136.0.0.0 (Chromium do sistema) e window.innerWidth 1440. A suíte de aceite (playwright.config só com o projeto Chromium, viewport 1440) roda com 28 passed e 0 failed, CA1 a CA26. As capturas da página inteira a 1440 px, vazia e com 14,00 × 2,70, têm os mesmos blocos, campos, escolhas, painel Resultado e LIMPAR das imagens tela-calculadora-vazia.png e tela-calculadora-preenchida.png, na mesma ordem e posição; a conferência linha a linha pelo valor computado fica para CT25 e CT26 (lote L4), ainda não executados.",
+   "executado_em": "2026-12-16T22:37:44Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT29-comparacao-vazia.png",
+     "descricao": "Lado a lado, a imagem tela-calculadora-vazia.png (esquerda) e a página inteira capturada no Chromium a 1440 px no estado vazio (direita)"
+    },
+    {
+     "tipo": "print",
+     "caminho": "prints/CT29-comparacao-preenchida.png",
+     "descricao": "Lado a lado, a imagem tela-calculadora-preenchida.png (esquerda) e a página inteira capturada no Chromium a 1440 px com 14,00 × 2,70 (direita)"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT29.txt",
+     "descricao": "userAgent e largura lidos por script, o resumo da suíte de aceite no Chromium a 1440 px (saída da Fase 4) e os estados da tela"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
   }
  ]
 }
