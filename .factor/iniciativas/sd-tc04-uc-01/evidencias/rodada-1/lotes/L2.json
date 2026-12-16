@@ -32,6 +32,37 @@
    "criterio_ambiguo": false,
    "duvida_criterio": null,
    "defeito": null
+  },
+  {
+   "caso": "CT9",
+   "caso_teste_id": "34ec55c5-34eb-4f8e-8ebc-7065a4cec9f0",
+   "resultado": "aprovado",
+   "observado": "Na janela nova: Comprimento total e Altura das paredes vazios (valor ''), Largura e Altura da porta 0,80 e 2,10, Largura e Altura da janela 1,20 e 1,00; linha Fosco Sempre Limpo marcada; 2 demãos marcadas. Teste da Fase 4 CA9 passou.",
+   "executado_em": "2026-12-16T22:29:41Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT9.png",
+     "descricao": "Topo da tela recém-aberta: paredes com 0,00 só como texto de ajuda, Fosco Sempre Limpo e 2 demãos marcadas"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H11/CT9-q02.png",
+     "descricao": "Mesma tela rolada: porta 0,80 e 2,10, janela 1,20 e 1,00"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT9.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA9) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
   }
  ]
 }
