@@ -187,6 +187,27 @@
    "criterio_ambiguo": false,
    "duvida_criterio": null,
    "defeito": null
+  },
+  {
+   "caso": "CT27",
+   "caso_teste_id": "5437219b-6fe6-4af6-b7b4-d3bcb8267399",
+   "resultado": "aprovado",
+   "observado": "Com 14,00 × 2,70, porta e janela de abertura: medição 1 (clicar em Toque Fosco Completo) 60,5 ms até 7,760 L; medição 2 (de volta a Fosco Sempre Limpo, clicar em 3 demãos) 32,6 ms até 10,476 L; medição 3 (altura de 2,70 para 2,50) 22,3 ms até 35,00 m² e 6,424 L; medição 4 (altura para 0) 11,5 ms até a mensagem pedindo as paredes. As quatro abaixo de 1000 ms, com os valores novos na tela. Teste da Fase 4 CA14 passou.",
+   "executado_em": "2026-12-16T22:37:39Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT27.txt",
+     "descricao": "As quatro medições (mudança, tempo em ms e painel depois), o painel antes da medição 3 e o comando e trecho da saída da Fase 4 (CA14)"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
   }
  ]
 }

@@ -1,0 +1,204 @@
+Medição do RNF1 no Chromium (HeadlessChrome) a 1440x720, script playwright-core em http://localhost:5173, performance.now() antes da mudança e depois de o painel mostrar o valor novo (waitForFunction com polling por quadro).
+
+$ CHROMIUM_PATH=/usr/bin/chromium-browser npm run test:e2e
+commit: f1629c29d23df15816cd528c3d8bec7fdfdf9442
+saída completa: saidas/sd-express-calculadora-de-tinta-1.txt
+
+Trecho literal da saída da Fase 4 (CA14:):
+  ✓  18 [chromium] › e2e/resultado.spec.ts:89:1 › CA14: escolher Toque Fosco Completo mostra em menos de 1 s 7,760 L, 3 galões, R$ 659,70 e sobra de 3,040 L (883ms)
+  28 passed (14.4s)
+
+Medições de tempo no navegador (performance.now, da mudança até o painel mostrar o valor novo ou o aviso):
+[
+ {
+  "medicao": "1: clicar em Toque Fosco Completo até o painel mostrar 7,760 L",
+  "ms": 60.5,
+  "painel_depois": "Resultado\n\n3 galões de 3,6 L\n\nToque Fosco Completo · 2 demãos\n\nÁrea das paredes\n14,00 m × 2,70 m\n37,80 m²\nPorta e janela\ndescontadas da área\n2,88 m²\nÁrea a pintar\n34,92 m²\nTinta necessária\n9 m² por litro, por demão\n7,760 L\nCusto estimado\nR$ 659,70\n\n3 galões de R$ 219,90. Sobram 3,040 L."
+ },
+ {
+  "medicao": "2: (de volta a Fosco Sempre Limpo) clicar em 3 demãos até o painel mostrar 10,476 L",
+  "ms": 32.6,
+  "painel_depois": "Resultado\n\n3 galões de 3,6 L\n\nFosco Sempre Limpo · 3 demãos\n\nÁrea das paredes\n14,00 m × 2,70 m\n37,80 m²\nPorta e janela\ndescontadas da área\n2,88 m²\nÁrea a pintar\n34,92 m²\nTinta necessária\n10 m² por litro, por demão\n10,476 L\nCusto estimado\nR$ 569,70\n\n3 galões de R$ 189,90. Sobram 0,324 L."
+ },
+ {
+  "medicao": "3: mudar só a Altura das paredes de 2,70 para 2,50 até o valor novo aparecer",
+  "ms": 22.3,
+  "painel_depois": "Resultado\n\n2 galões de 3,6 L\n\nFosco Sempre Limpo · 2 demãos\n\nÁrea das paredes\n14,00 m × 2,50 m\n35,00 m²\nPorta e janela\ndescontadas da área\n2,88 m²\nÁrea a pintar\n32,12 m²\nTinta necessária\n10 m² por litro, por demão\n6,424 L\nCusto estimado\nR$ 379,80\n\n2 galões de R$ 189,90. Sobram 0,776 L."
+ },
+ {
+  "medicao": "4: mudar só a Altura das paredes para 0 até o aviso aparecer",
+  "ms": 11.5,
+  "painel_depois": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado."
+ }
+]
+
+Leituras por script no navegador:
+{
+ "painel_antes_medicao_3": "Resultado\n\n2 galões de 3,6 L\n\nFosco Sempre Limpo · 2 demãos\n\nÁrea das paredes\n14,00 m × 2,70 m\n37,80 m²\nPorta e janela\ndescontadas da área\n2,88 m²\nÁrea a pintar\n34,92 m²\nTinta necessária\n10 m² por litro, por demão\n6,984 L\nCusto estimado\nR$ 379,80\n\n2 galões de R$ 189,90. Sobram 0,216 L."
+}
+
+Passos no navegador (Chromium 1440x720, 2026-12-16T22:37:39Z):
+[
+ {
+  "acao": "abrir e preencher 14,00 e 2,70 (Fosco Sempre Limpo, 2 demãos)",
+  "quadro": null,
+  "estado": {
+   "url": "http://localhost:5173/",
+   "campos": {
+    "Comprimento total das paredes": "14,00",
+    "Altura das paredes": "2,70",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "demaos_oferecidas": [
+    "1",
+    "2",
+    "3"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\n2 galões de 3,6 L\n\nFosco Sempre Limpo · 2 demãos\n\nÁrea das paredes\n14,00 m × 2,70 m\n37,80 m²\nPorta e janela\ndescontadas da área\n2,88 m²\nÁrea a pintar\n34,92 m²\nTinta necessária\n10 m² por litro, por demão\n6,984 L\nCusto estimado\nR$ 379,80\n\n2 galões de R$ 189,90. Sobram 0,216 L.",
+   "valores_resultado_presentes": true,
+   "botoes_na_tela": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo",
+    "1",
+    "2",
+    "3",
+    "LIMPAR"
+   ],
+   "entradas_na_tela": [
+    {
+     "tipo": "text",
+     "rotulo": "Comprimento total das paredes",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura das paredes",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Largura da porta",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura da porta",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Largura da janela",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura da janela",
+     "autocomplete": "off"
+    }
+   ],
+   "campos_senha_email": 0,
+   "textos_login": [
+    "conta"
+   ],
+   "localStorage_itens": 0,
+   "sessionStorage_itens": 0,
+   "cookies": ""
+  }
+ },
+ {
+  "acao": "de volta a Fosco Sempre Limpo e 2 demãos (6,984 L)",
+  "quadro": null,
+  "estado": {
+   "url": "http://localhost:5173/",
+   "campos": {
+    "Comprimento total das paredes": "14,00",
+    "Altura das paredes": "2,70",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "demaos_oferecidas": [
+    "1",
+    "2",
+    "3"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\n2 galões de 3,6 L\n\nFosco Sempre Limpo · 2 demãos\n\nÁrea das paredes\n14,00 m × 2,70 m\n37,80 m²\nPorta e janela\ndescontadas da área\n2,88 m²\nÁrea a pintar\n34,92 m²\nTinta necessária\n10 m² por litro, por demão\n6,984 L\nCusto estimado\nR$ 379,80\n\n2 galões de R$ 189,90. Sobram 0,216 L.",
+   "valores_resultado_presentes": true,
+   "botoes_na_tela": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo",
+    "1",
+    "2",
+    "3",
+    "LIMPAR"
+   ],
+   "entradas_na_tela": [
+    {
+     "tipo": "text",
+     "rotulo": "Comprimento total das paredes",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura das paredes",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Largura da porta",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura da porta",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Largura da janela",
+     "autocomplete": "off"
+    },
+    {
+     "tipo": "text",
+     "rotulo": "Altura da janela",
+     "autocomplete": "off"
+    }
+   ],
+   "campos_senha_email": 0,
+   "textos_login": [
+    "conta"
+   ],
+   "localStorage_itens": 0,
+   "sessionStorage_itens": 0,
+   "cookies": ""
+  }
+ }
+]
