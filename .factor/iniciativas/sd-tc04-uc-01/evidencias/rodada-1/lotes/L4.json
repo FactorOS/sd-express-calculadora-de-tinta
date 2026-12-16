@@ -56,6 +56,92 @@
     "DF2",
     "DF3"
    ]
+  },
+  {
+   "caso": "CT26",
+   "caso_teste_id": "adfdd0b6-92e7-45eb-8f1f-566f0077c473",
+   "resultado": "reprovado",
+   "observado": "No Chromium a 1440 px com 14,00 × 2,70, Fosco Sempre Limpo e 2 demãos, a tela tem os blocos, textos, ordem e cores de M1 e os valores das regras (37,80 m², 2,88 m², 34,92 m², 6,984 L, 2 galões de 3,6 L, R$ 379,80, sobram 0,216 L); página de 1160 px, 7 botões e nenhum link; clicar no logotipo, em Fale com a gente, nos itens da navegação e em Início não muda endereço nem tela; com 1 demão, 1 galão de 3,6 L e Fosco Sempre Limpo · 1 demão. 67 das 72 linhas conferem. Diferem 5 linhas, em bordas de 1 e 2 px: T1-S02-L8 sublinhado do item ativo em x 831 a 970 (escrito 830 a 969); T1-S04-L5 3ª pílula termina em x 755 (escrito 756); T1-S04-L12 divisor abaixo das demãos em y 573 (escrito 574); T1-S05-L1 divisores em y 718 e 863 (escrito 719 e 864); T1-S07-L10 traço acima do custo em y 772 e 773 (escrito 771 e 772). Teste da Fase 4 CA26: 1 passed.",
+   "executado_em": "2026-12-16T22:53:02Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT26.png",
+     "descricao": "Tela com 14,00 × 2,70, Fosco Sempre Limpo e 2 demãos no Chromium a 1440 × 1160"
+    },
+    {
+     "tipo": "print",
+     "caminho": "prints/CT26-T1-S01.png",
+     "descricao": "T1-S01 (cabeçalho): M1 (acima) e a captura (abaixo)"
+    },
+    {
+     "tipo": "print",
+     "caminho": "prints/CT26-T1-S02.png",
+     "descricao": "T1-S02 (navegação): M1 (acima) e a captura (abaixo)"
+    },
+    {
+     "tipo": "print",
+     "caminho": "prints/CT26-T1-S03.png",
+     "descricao": "T1-S03 (abertura da página): M1 (acima) e a captura (abaixo)"
+    },
+    {
+     "tipo": "print",
+     "caminho": "prints/CT26-T1-S04.png",
+     "descricao": "T1-S04 (cartão: título, linha de tinta e demãos): M1 (acima) e a captura (abaixo)"
+    },
+    {
+     "tipo": "print",
+     "caminho": "prints/CT26-T1-S05.png",
+     "descricao": "T1-S05 (Paredes, Porta e Janela): M1 (acima) e a captura (abaixo)"
+    },
+    {
+     "tipo": "print",
+     "caminho": "prints/CT26-T1-S06.png",
+     "descricao": "T1-S06 (LIMPAR): M1 (acima) e a captura (abaixo)"
+    },
+    {
+     "tipo": "print",
+     "caminho": "prints/CT26-T1-S07.png",
+     "descricao": "T1-S07 (painel Resultado): M1 (acima) e a captura (abaixo)"
+    },
+    {
+     "tipo": "print",
+     "caminho": "prints/CT26-T1-S08.png",
+     "descricao": "T1-S08 (abaixo do conteúdo): M1 (acima) e a captura (abaixo)"
+    },
+    {
+     "tipo": "print",
+     "caminho": "prints/CT26-diferencas.png",
+     "descricao": "Ampliação 10× (M1 à esquerda, captura à direita): início e fim do sublinhado do item ativo, borda direita da 3ª pílula, divisor abaixo das demãos e traço acima do custo"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H21/CT26-q04.png",
+     "descricao": "Com 1 demão: 1 galão de 3,6 L, Fosco Sempre Limpo · 1 demão e 1 galão de R$ 189,90. Sobram 0,108 L."
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT26-estilo.json",
+     "descricao": "Valor computado e medida em pixels das 72 linhas T1-S01 a T1-S08, na captura e em M1"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT26.txt",
+     "descricao": "Comando e saída do teste da Fase 4 (CA26) e o resumo linha a linha"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": [
+    "DF1",
+    "DF2",
+    "DF3",
+    "DF4"
+   ]
   }
  ]
 }

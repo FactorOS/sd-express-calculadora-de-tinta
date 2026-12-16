@@ -1,0 +1,341 @@
+CT26 · CA26 · rodada-1 · lote L4
+Repositório sd-express-calculadora-de-tinta, branch factor/sd-tc04-uc-01-202612161820, commit f1629c29d23df15816cd528c3d8bec7fdfdf9442
+Aplicação: npm ci; npm run dev (Vite em http://localhost:5173). Navegador: Chromium do sistema (/usr/bin/chromium-browser, HeadlessChrome), viewport 1440 × 1160, sem fullPage.
+Especificação de tela f7b18db7 (M1 tela-calculadora-preenchida.png); método: Chromium do sistema (HeadlessChrome) a 1440 × 1160, deviceScaleFactor 1, sem fullPage; valores computados por getComputedStyle e getBoundingClientRect; pixels medidos na captura e no Material pelo mesmo script (px.py). Bordas e linhas de 1 ou 2 px (sem suavização) comparadas exatamente; caixas de texto comparadas com o Material pelo mesmo método, com até 1 px de diferença por suavização do glifo.
+
+$ CHROMIUM_PATH=/usr/bin/chromium-browser npx playwright test -g "CA26:"   (teste da Fase 4, apoio)
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › e2e/tela.spec.ts:116:1 › CA26: com 14,00 × 2,70 a tela tem os blocos, campos, rótulos, escolhas, itens de resultado e Limpar de M1 (671ms)
+
+  1 passed (1.3s)
+
+Linha a linha (esperado | medido na captura | conclusão):
+- T1-S01-L1 [confere] esperado: logotipo à esquerda e Fale com a gente à direita, faixa y 0 a 62
+    captura: [[135, 256, 20, 43], [1188, 1302, 27, 39]]
+    M1: [[135, 256, 20, 43], [1188, 1302, 26, 38]]
+    computado: {"cabecalho": {"rect": [0, 0, 1440, 64], "backgroundColor": "rgb(255, 255, 255)", "borderBottomWidth": "1px", "borderBottomColor": "rgb(232, 232, 232)"}, "logo": [135, 17, 256.2, 46], "contato": [1186.3, 23.5, 1304, 39.5]}
+    conclusão: confere com o escrito
+- T1-S01-L2 [confere] esperado: #ffffff (pixel x 5, y 5)
+    captura: "#ffffff"
+    M1: "#ffffff"
+    computado: {"backgroundColor": "rgb(255, 255, 255)"}
+    conclusão: confere com o escrito
+- T1-S01-L3 [confere] esperado: 1 px #e8e8e8 em y 63, x 0 a 1439
+    captura: [[[63, 63]], [[0, 1439]]]
+    M1: [[[63, 63]], [[0, 1439]]]
+    computado: {"borderBottomWidth": "1px", "borderBottomColor": "rgb(232, 232, 232)"}
+    conclusão: confere com o escrito
+- T1-S01-L4 [confere] esperado: quadrado #f66602 24 × 24, x 135 a 158, y 20 a 43, cantos arredondados
+    captura: [135, 158, 20, 43]
+    M1: [135, 158, 20, 43]
+    computado: {"rect": [134.8, 19.3, 159.2, 43.7], "backgroundColor": "rgb(246, 102, 2)", "borderTopLeftRadius": "4px"}
+    conclusão: confere com o escrito
+- T1-S01-L5 [confere] esperado: Suvinil
+    captura: null
+    computado: "Suvinil"
+    conclusão: confere com o escrito
+- T1-S01-L6 [confere] esperado: #000000, x 166 a 256, S com 20 px (y 22 a 41), texto mais pesado do cabeçalho e navegação
+    captura: [[167, 256, 20, 40], [167, 180, 22, 40]]
+    M1: [[166, 256, 20, 40], [166, 180, 22, 40]]
+    computado: {"color": "rgb(0, 0, 0)", "fontWeight": "700", "fontSize": "29px", "fontFamily": "\"Work Sans\", system-ui, sans-serif"}
+    conclusão: confere com o escrito
+- T1-S01-L7 [confere] esperado: Fale com a gente
+    captura: null
+    computado: "Fale com a gente"
+    conclusão: confere com o escrito
+- T1-S01-L8 [confere] esperado: #666666, F com 9 px (y 27 a 35)
+    captura: [1188, 1192, 28, 36]
+    M1: [1188, 1192, 27, 35]
+    computado: {"color": "rgb(102, 102, 102)", "fontSize": "14px", "fontWeight": "400"}
+    conclusão: confere com o escrito
+- T1-S01-L9 [confere] esperado: x 1187 a 1303, y 26 a 38
+    captura: [1188, 1302, 27, 39]
+    M1: [1188, 1302, 26, 38]
+    conclusão: confere com o escrito
+- T1-S01-L10 [confere] esperado: nenhum link, botão nem ação; clicar não muda a página
+    captura: null
+    computado: [{"nome": "logotipo", "tag": "div", "temA": false, "temButton": false, "onclick": false, "role": null, "urlAntes": "http://localhost:5173/", "urlDepois": "http://localhost:5173/", "paginas": 0, "telaIgual": true}, {"nome": "Fale com a gente", "tag": "span", "temA": false, "temButton": false, "onclick": false, "role": null, "urlAntes": "http://localhost:5173/", "urlDepois": "http://localhost:5173/", "paginas": 0, "telaIgual": true}]
+    conclusão: confere com o escrito
+- T1-S02-L1 [confere] esperado: Produtos, Cores, Ideias de pintura, Calculadora de tinta, centrados (x 471 a 969, centro 720)
+    captura: [471, 969, 82, 94]
+    M1: [471, 969, 81, 94]
+    computado: ["Produtos", "Cores", "Ideias de pintura", "Calculadora de tinta"]
+    conclusão: confere com o escrito
+- T1-S02-L2 [confere] esperado: Produtos · Cores · Ideias de pintura · Calculadora de tinta, literais
+    captura: null
+    computado: ["Produtos", "Cores", "Ideias de pintura", "Calculadora de tinta"]
+    conclusão: confere com o escrito
+- T1-S02-L3 [confere] esperado: inícios x 471, 580, 668, 830; texto y 82 a 94
+    captura: [[471, 580, 667, 831], [82, 94]]
+    M1: [[471, 580, 668, 831], [81, 94]]
+    computado: [[469.4, 64, 532.1, 111], [579.1, 64, 618.8, 111], [665.8, 64, 783.7, 111], [830.7, 64, 970.6, 111]]
+    conclusão: confere com o escrito
+- T1-S02-L4 [confere] esperado: inativos #333333
+    captura: null
+    computado: [{"color": "rgb(51, 51, 51)"}, {"color": "rgb(51, 51, 51)"}, {"color": "rgb(51, 51, 51)"}]
+    conclusão: confere com o escrito
+- T1-S02-L5 [confere] esperado: maiúsculas 9 px (P de Produtos y 83 a 91), mesmo tamanho nos quatro
+    captura: [471, 476, 83, 91]
+    M1: [471, 477, 83, 91]
+    computado: ["14px", "14px", "14px", "14px"]
+    conclusão: confere com o escrito
+- T1-S02-L6 [confere] esperado: ativo #f66602
+    captura: null
+    computado: {"color": "rgb(246, 102, 2)"}
+    conclusão: confere com o escrito
+- T1-S02-L7 [confere] esperado: ativo com peso maior
+    captura: null
+    computado: ["400", "400", "400", "600"]
+    conclusão: confere com o escrito
+- T1-S02-L8 [DIFERE] esperado: sublinhado 2 px #f66602 em y 110 a 111, x 830 a 969
+    captura: [[[831, 970]], [[831, 970]], [[110, 111]]]
+    M1: [[[830, 969]], [[830, 969]], [[110, 111]]]
+    computado: {"borderBottomWidth": "0px", "borderBottomColor": "rgb(246, 102, 2)", "textDecorationLine": "none"}
+    conclusão: linha sem suavização: o sublinhado da captura ocupa x 831 a 970 nas linhas y 110 e 111; o escrito e M1 têm x 830 a 969
+- T1-S02-L9 [confere] esperado: 1 px #e8e8e8 em y 111, x 0 a 1439 fora do sublinhado
+    captura: [[[0, 830], [971, 1439]], [[111, 111]]]
+    M1: [[[0, 829], [970, 1439]], [[111, 111]]]
+    computado: {"borderBottomWidth": "1px", "borderBottomColor": "rgb(232, 232, 232)"}
+    conclusão: confere com o escrito
+- T1-S02-L10 [confere] esperado: nenhum link, botão nem ação nos quatro itens; clicar não muda a página
+    captura: null
+    computado: [{"nome": "Produtos", "tag": "span", "temA": false, "temButton": false, "onclick": false, "role": null, "urlAntes": "http://localhost:5173/", "urlDepois": "http://localhost:5173/", "paginas": 0, "telaIgual": true}, {"nome": "Cores", "tag": "span", "temA": false, "temButton": false, "onclick": false, "role": null, "urlAntes": "http://localhost:5173/", "urlDepois": "http://localhost:5173/", "paginas": 0, "telaIgual": true}, {"nome": "Ideias de pintura", "tag": "span", "temA": false, "temButton": f
+    conclusão: confere com o escrito
+- T1-S03-L1 [confere] esperado: 1168 px, x 136 a 1304, centrada
+    captura: [136, 1303]
+    M1: [136, 1303]
+    computado: {"rect": [136, 112, 1304, 1160]}
+    conclusão: confere com o escrito
+- T1-S03-L2 [confere] esperado: Início / Calculadora de tinta
+    captura: null
+    computado: "Início / Calculadora de tinta"
+    conclusão: confere com o escrito
+- T1-S03-L3 [confere] esperado: #999999, a partir de x 137, y 156 a 166, maiúsculas 9 px
+    captura: [137, 312, 156, 166]
+    M1: [137, 312, 156, 166]
+    computado: {"color": "rgb(153, 153, 153)", "fontSize": "13px"}
+    conclusão: confere com o escrito
+- T1-S03-L4 [confere] esperado: Quanto de tinta este cômodo precisa?
+    captura: null
+    computado: "Quanto de tinta este cômodo precisa?"
+    conclusão: confere com o escrito
+- T1-S03-L5 [confere] esperado: #000000 a partir de x 137, Q do topo y 193 à base y 215; traço mais fino que Medidas do cômodo
+    captura: [138, 194, 214]
+    M1: [138, 193, 214]
+    computado: {"color": "rgb(0, 0, 0)", "fontWeight": "300", "fontSize": "32px", "fontFamily": "\"Work Sans\", system-ui, sans-serif"}
+    conclusão: confere com o escrito
+- T1-S03-L6 [confere] esperado: Informe as paredes, a porta e a janela do cômodo. A calculadora mostra a área, os litros, os galões e o custo.
+    captura: null
+    computado: "Informe as paredes, a porta e a janela do cômodo. A calculadora mostra a área, os litros, os galões e o custo."
+    conclusão: confere com o escrito
+- T1-S03-L7 [confere] esperado: duas linhas, a 1ª termina em a área, (x 757); linhas em y 237 a 252 e 261 a 276
+    captura: [[[237, 251], [262, 275]], 757]
+    M1: [[[237, 252], [261, 276]], 757]
+    conclusão: confere com o escrito
+- T1-S03-L8 [confere] esperado: #666666, I com 11 px (y 238 a 248)
+    captura: [138, 138, 239, 248]
+    M1: [138, 138, 238, 248]
+    computado: {"color": "rgb(102, 102, 102)", "fontSize": "16px"}
+    conclusão: confere com o escrito
+- T1-S03-L9 [confere] esperado: cartão e painel começam em y 312
+    captura: [[[312, 312]], [[312, 312]]]
+    M1: [[[312, 312]], [[312, 312]]]
+    conclusão: confere com o escrito
+- T1-S03-L10 [confere] esperado: Início sem link nem ação; clicar não muda
+    captura: null
+    computado: [{"nome": "Início / Calculadora de tinta", "tag": "p", "temA": false, "temButton": false, "onclick": false, "role": null, "urlAntes": "http://localhost:5173/", "urlDepois": "http://localhost:5173/", "paginas": 0, "telaIgual": true}]
+    conclusão: confere com o escrito
+- T1-S04-L1 [confere] esperado: x 136 a 788, y 312 a 1089; fundo #ffffff, borda 1 px #e8e8e8, cantos ~4 px
+    captura: [[[136, 136], [788, 788]], [[312, 312], [573, 573], [718, 718], [863, 863], [1089, 1089]], "#ffffff"]
+    M1: [[[136, 136], [788, 788]], [[312, 312], [574, 574], [719, 719], [864, 864], [1089, 1089]], "#ffffff"]
+    computado: {"rect": [136, 312, 789, 1090], "backgroundColor": "rgb(255, 255, 255)", "borderTopWidth": "1px", "borderTopColor": "rgb(232, 232, 232)", "borderTopLeftRadius": "4px"}
+    conclusão: confere com o escrito
+- T1-S04-L2 [confere] esperado: conteúdo de x 165 a 759
+    captura: [165, 759]
+    M1: [165, 759]
+    conclusão: confere com o escrito
+- T1-S04-L3 [confere] esperado: Medidas do cômodo #000000, x 166, M com 14 px (y 349 a 362), peso maior que os rótulos
+    captura: [167, 180, 349, 361]
+    M1: [167, 180, 349, 362]
+    computado: {"color": "rgb(0, 0, 0)", "fontWeight": "500", "fontSize": "20px"}
+    conclusão: confere com o escrito
+- T1-S04-L4 [confere] esperado: Linha de tinta, #666666, y 395 a 404, L com 10 px
+    captura: [[166, 252, 394, 403], [166, 171, 395, 403]]
+    M1: [[166, 252, 395, 404], [166, 172, 396, 404]]
+    computado: {"txt": "Linha de tinta", "color": "rgb(102, 102, 102)", "fontSize": "13px"}
+    conclusão: confere com o escrito
+- T1-S04-L5 [DIFERE] esperado: três pílulas x 165 a 351, 362 a 547, 558 a 756; y 418 a 457; espaço 10 px; raio 20 px
+    captura: [[[165, 165], [187, 192], [196, 196], [201, 201], [204, 205], [209, 210], [212, 213], [218, 219], [221, 222], [226, 227], [235, 237], [240, 241], [248, 248], [257, 258], [262, 263], [266, 267], [271, 272], [275, 276], [280, 281], [285, 286], [293, 296], [299, 299], [301, 302], [305, 306], [310, 311], [313, 314], [318, 319], [323, 324], [328, 329], [351, 351], [362, 363], [383, 389], [391, 393], [396, 402], [407, 408], [412, 412], [414, 416], [419, 421], [428, 434], [436, 438], [441, 442], [444, 446], [449, 451], [454, 455], [458, 459], [463, 464], [466, 468], [472, 474], [477, 478], [485, 486]
+    M1: [[[165, 165], [187, 193], [196, 197], [200, 201], [204, 205], [209, 210], [212, 213], [218, 219], [221, 222], [226, 227], [235, 237], [240, 241], [248, 249], [257, 258], [262, 263], [266, 267], [271, 272], [275, 276], [280, 281], [285, 286], [293, 296], [299, 302], [305, 306], [310, 311], [313, 314], [318, 319], [323, 324], [328, 329], [351, 351], [362, 363], [383, 389], [391, 392], [396, 397], [3
+    computado: [{"rect": [165, 418, 351.5, 458], "borderTopLeftRadius": "20px"}, {"rect": [361.5, 418, 547.8, 458], "borderTopLeftRadius": "20px"}, {"rect": [557.8, 418, 756.5, 458], "borderTopLeftRadius": "20px"}]
+    conclusão: linha sem suavização: na linha y 438, as bordas das duas primeiras pílulas batem (165 a 351, 362 a 547) e a terceira começa em 558, mas termina em x 755 na captura; o escrito e M1 têm 756 (DOM: 557,8 a 756,5)
+- T1-S04-L6 [confere] esperado: Rende & Cobre Muito, Fosco Sempre Limpo, Toque Fosco Completo, centrados
+    captura: null
+    computado: ["Rende & Cobre Muito", "Fosco Sempre Limpo", "Toque Fosco Completo"]
+    conclusão: confere com o escrito
+- T1-S04-L7 [confere] esperado: não escolhida: borda 1 px #999999, fundo #ffffff, texto #333333
+    captura: null
+    computado: [{"txt": "Rende & Cobre Muito", "borderTopWidth": "1px", "borderTopColor": "rgb(153, 153, 153)", "backgroundColor": "rgb(255, 255, 255)", "color": "rgb(51, 51, 51)", "fontWeight": "400"}, {"txt": "Toque Fosco Completo", "borderTopWidth": "1px", "borderTopColor": "rgb(153, 153, 153)", "backgroundColor": "rgb(255, 255, 255)", "color": "rgb(51, 51, 51)", "fontWeight": "400"}, {"txt": "1", "borderTopWidth": "1px", "borderTopColor": "rgb(153, 153, 153)", "backgroundColor": "rgb(255, 255, 255)", "colo
+    conclusão: confere com o escrito
+- T1-S04-L8 [confere] esperado: escolhida: borda 2 px #f66602, fundo #ffffff, texto #f66602 peso maior; y 419 só a escolhida com #f66602
+    captura: [[375, 534]]
+    M1: [[375, 534]]
+    computado: [{"txt": "Fosco Sempre Limpo", "borderTopWidth": "2px", "borderTopColor": "rgb(246, 102, 2)", "backgroundColor": "rgb(255, 255, 255)", "color": "rgb(246, 102, 2)", "fontWeight": "600"}, {"txt": "2", "borderTopWidth": "2px", "borderTopColor": "rgb(246, 102, 2)", "backgroundColor": "rgb(255, 255, 255)", "color": "rgb(246, 102, 2)", "fontWeight": "600"}]
+    conclusão: confere com o escrito
+- T1-S04-L9 [confere] esperado: maiúsculas 9 px (R de Rende y 434 a 442); algarismos demãos 9 px (y 525 a 533)
+    captura: [[434, 442], [526, 534]]
+    M1: [[434, 442], [525, 533]]
+    computado: ["14px", "14px", "14px", "14px", "14px", "14px"]
+    conclusão: confere com o escrito
+- T1-S04-L10 [confere] esperado: Demãos, #666666, y 486 a 495
+    captura: [166, 215, 486, 495]
+    M1: [166, 215, 486, 495]
+    computado: {"txt": "Demãos", "color": "rgb(102, 102, 102)"}
+    conclusão: confere com o escrito
+- T1-S04-L11 [confere] esperado: 1, 2 e 3 em 56 × 40: x 165 a 220, 231 a 286, 297 a 352; y 510 a 549
+    captura: [[[165, 165], [193, 194], [220, 220], [231, 232], [256, 256], [260, 261], [285, 286], [297, 297], [326, 327], [352, 352]], [[510, 510], [549, 549]]]
+    M1: [[[165, 165], [193, 194], [220, 220], [231, 232], [259, 261], [285, 286], [297, 297], [324, 327], [352, 352]], [[510, 510], [549, 549]]]
+    computado: [{"txt": "1", "rect": [165, 510, 221, 550]}, {"txt": "2", "rect": [231, 510, 287, 550]}, {"txt": "3", "rect": [297, 510, 353, 550]}]
+    conclusão: confere com o escrito
+- T1-S04-L12 [DIFERE] esperado: divisor 1 px #e8e8e8 em y 574, x 165 a 759
+    captura: [[], [[573, 573]]]
+    M1: [[[165, 759]], [[574, 574]]]
+    conclusão: linha sem suavização: o divisor abaixo das demãos está em y 573 na captura (coluna x 400: #e8e8e8 em 573, #ffffff em 574); o escrito e M1 têm y 574
+- T1-S05-L1 [DIFERE] esperado: Paredes, Porta, Janela; divisores 1 px #e8e8e8 em y 719 e 864, x 165 a 759
+    captura: [[], []]
+    M1: [[[165, 759]], [[165, 759]]]
+    computado: ["Paredes", "Porta", "Janela"]
+    conclusão: ordem Paredes, Porta, Janela confere; linha sem suavização: os divisores estão em y 718 e y 863 na captura (coluna x 400); o escrito e M1 têm y 719 e y 864
+- T1-S05-L2 [confere] esperado: #000000, x 166, y 600 a 610, 746 a 755, 890 a 900; maiúsculas 10 px; peso maior que rótulos
+    captura: [[166, 223, 600, 610], [166, 203, 746, 755], [165, 213, 890, 900]]
+    M1: [[166, 223, 600, 610], [166, 204, 746, 755], [165, 213, 890, 900]]
+    computado: [{"txt": "Paredes", "color": "rgb(0, 0, 0)", "fontWeight": "600", "fontSize": "15px"}, {"txt": "Porta", "color": "rgb(0, 0, 0)", "fontWeight": "600", "fontSize": "15px"}, {"txt": "Janela", "color": "rgb(0, 0, 0)", "fontWeight": "600", "fontSize": "15px"}]
+    conclusão: confere com o escrito
+- T1-S05-L3 [confere] esperado: Comprimento total das paredes / Altura das paredes; Largura da porta / Altura da porta; Largura da janela / Altura da janela
+    captura: null
+    computado: ["Comprimento total das paredes", "Altura das paredes", "Largura da porta", "Altura da porta", "Largura da janela", "Altura da janela"]
+    conclusão: confere com o escrito
+- T1-S05-L4 [confere] esperado: #666666, maiúsculas 9 px, início x 166 e x 470; y 633 a 645 para o campo em y 655
+    captura: [[166, 366, 633, 645], [470, 588, 633, 645]]
+    M1: [[166, 366, 633, 645], [471, 588, 633, 645]]
+    computado: [{"color": "rgb(102, 102, 102)", "fontSize": "13px"}, {"color": "rgb(102, 102, 102)", "fontSize": "13px"}]
+    conclusão: confere com o escrito
+- T1-S05-L5 [confere] esperado: campos x 165 a 453 e 470 a 759; y 655 a 698, 800 a 843, 945 a 988; fundo #ffffff, borda 1 px #999999, cantos ~4 px
+    captura: [[[165, 165], [453, 453], [470, 470], [759, 759]], [[640, 641], [655, 655], [698, 698], [782, 785], [800, 800], [843, 843], [926, 926], [945, 945], [988, 988]]]
+    M1: [[[165, 165], [453, 453], [470, 470], [759, 759]], [[655, 655], [698, 698], [783, 785], [800, 800], [843, 843], [926, 926], [945, 945], [988, 988]]]
+    computado: [{"rect": [165, 655, 454, 699], "backgroundColor": "rgba(0, 0, 0, 0)", "borderTopWidth": "0px", "borderTopColor": "rgb(0, 0, 0)", "borderTopLeftRadius": "0px"}, {"rect": [470, 655, 760, 699], "backgroundColor": "rgba(0, 0, 0, 0)", "borderTopWidth": "0px", "borderTopColor": "rgb(0, 0, 0)", "borderTopLeftRadius": "0px"}, {"rect": [165, 800, 454, 844], "backgroundColor": "rgba(0, 0, 0, 0)", "borderTopWidth": "0px", "borderTopColor": "rgb(0, 0, 0)", "borderTopLeftRadius": "0px"}, {"rect": [470, 800,
+    conclusão: as seis caixas têm as bordas em x 165, 453, 470, 759 (linha y 660) e y 655, 698, 800, 843, 945, 988 (coluna x 250) na captura e em M1; os demais trechos da coluna x 250 são texto dos rótulos
+- T1-S05-L6 [confere] esperado: texto como digitado, sem máscara: 14,00 e 2,70; 0,80, 2,10, 1,20, 1,00; digitar 10 num campo vazio mostra 10
+    captura: null
+    computado: {"campos": ["[value=14,00][placeholder=0,00]", "[value=2,70][placeholder=0,00]", "[value=0,80][placeholder=]", "[value=2,10][placeholder=]", "[value=1,20][placeholder=]", "[value=1,00][placeholder=]"], "digitar_10": "10"}
+    conclusão: confere com o escrito
+- T1-S05-L7 [confere] esperado: #000000, à esquerda, a partir de x 178, algarismos 10 px (y 671 a 680)
+    captura: [[178, 195, 672, 683], [484, 496, 672, 683]]
+    M1: [[178, 195, 671, 682], [484, 496, 671, 682]]
+    computado: [{"color": "rgb(0, 0, 0)", "textAlign": "start", "fontSize": "15px", "paddingLeft": "12px"}, {"color": "rgb(0, 0, 0)", "textAlign": "start", "fontSize": "15px", "paddingLeft": "12px"}]
+    conclusão: texto: medida pela caixa dos pixels do glifo; a da captura e a do Material M1 pelo mesmo método diferem em até 1 px (borda do glifo suavizada), dentro da precisão da medida; algarismos em y 672 a 683 na captura e 671 a 682 em M1, a partir de x 178; cor #000000 e alinhamento à esquerda pelo valor computado
+- T1-S05-L8 [confere] esperado: m #999999 à direita: x 429 a 439 e 734 a 744, y 674 a 680
+    captura: [[429, 439, 675, 681], [735, 745, 675, 681]]
+    M1: [[429, 439, 674, 680], [734, 744, 674, 680]]
+    computado: [{"color": "rgb(153, 153, 153)", "rect": [427.7, 670, 441, 684]}, {"color": "rgb(153, 153, 153)", "rect": [733.7, 670, 747, 684]}]
+    conclusão: confere com o escrito
+- T1-S05-L9 [confere] esperado: nenhum botão ou link para outro cômodo, porta ou janela
+    captura: null
+    computado: {"botoes": ["Rende & Cobre Muito", "Fosco Sempre Limpo", "Toque Fosco Completo", "1", "2", "3", "LIMPAR"], "links": 0}
+    conclusão: confere com o escrito
+- T1-S06-L1 [confere] esperado: 114 × 44, x 646 a 759, y 1017 a 1060; y 1030 e x 700 #f66602
+    captura: [[[646, 646], [759, 759]], [[1017, 1017], [1060, 1060]]]
+    M1: [[[646, 646], [759, 759]], [[1017, 1017], [1060, 1060]]]
+    computado: {"rect": [646, 1017, 760, 1061]}
+    conclusão: confere com o escrito
+- T1-S06-L2 [confere] esperado: borda 1 px #f66602, fundo #ffffff, cantos ~4 px
+    captura: "#ffffff"
+    M1: "#ffffff"
+    computado: {"borderTopWidth": "1px", "borderTopColor": "rgb(246, 102, 2)", "backgroundColor": "rgb(255, 255, 255)", "borderTopLeftRadius": "4px"}
+    conclusão: confere com o escrito
+- T1-S06-L3 [confere] esperado: LIMPAR #f66602, 9 px (y 1035 a 1043), centrado x 676 a 729, peso maior que rótulos
+    captura: [677, 728, 1035, 1043]
+    M1: [676, 728, 1035, 1043]
+    computado: {"txt": "LIMPAR", "color": "rgb(246, 102, 2)", "fontSize": "13px", "fontWeight": "600", "textTransform": "none"}
+    conclusão: confere com o escrito
+- T1-S06-L4 [confere] esperado: borda inferior do cartão em y 1089, 28 px abaixo do botão; botão 28 px abaixo do último campo (y 988)
+    captura: [[[1089, 1089]], [[1017, 1017], [1060, 1060]], [[988, 988]]]
+    M1: [[[1089, 1089]], [[1017, 1017], [1060, 1060]], [[988, 988]]]
+    conclusão: confere com o escrito
+- T1-S06-L5 [confere] esperado: nenhum botão Calcular; 7 botões
+    captura: null
+    computado: ["Rende & Cobre Muito", "Fosco Sempre Limpo", "Toque Fosco Completo", "1", "2", "3", "LIMPAR"]
+    conclusão: confere com o escrito
+- T1-S07-L1 [confere] esperado: x 821 a 1303, y 312 a 895; fundo #f7f7f7, borda 1 px #e8e8e8, cantos ~4 px; 32 px à direita do cartão
+    captura: [[[821, 821], [1303, 1303]], [[312, 312], [895, 895]], "#f7f7f7"]
+    M1: [[[821, 821], [1303, 1303]], [[312, 312], [895, 895]], "#f7f7f7"]
+    computado: {"rect": [821, 312, 1304, 896], "backgroundColor": "rgb(247, 247, 247)", "borderTopWidth": "1px", "borderTopColor": "rgb(232, 232, 232)", "borderTopLeftRadius": "4px"}
+    conclusão: confere com o escrito
+- T1-S07-L2 [confere] esperado: conteúdo de x 850 a 1274
+    captura: [[850, 1274]]
+    M1: [[850, 1274]]
+    conclusão: confere com o escrito
+- T1-S07-L3 [confere] esperado: Resultado #000000, x 851, R com 15 px (y 349 a 363), peso maior que rótulos dos itens
+    captura: [852, 862, 349, 361]
+    M1: [851, 861, 349, 362]
+    computado: {"txt": "Resultado", "color": "rgb(0, 0, 0)", "fontWeight": "500", "fontSize": "20px"}
+    conclusão: texto: medida pela caixa dos pixels do glifo; a da captura e a do Material M1 pelo mesmo método diferem em até 1 px (borda do glifo suavizada), dentro da precisão da medida; R em x 852, y 349 a 361 na captura e x 851, y 349 a 362 em M1
+- T1-S07-L4 [confere] esperado: número #f66602 peso maior, 30 px (y 400 a 429); galões de 3,6 L #000000 peso menor, L com 30 px; começa em x 851
+    captura: [[852, 873, 400, 429], [870, 1199, 396, 438]]
+    M1: [[851, 872, 400, 429], [870, 1195, 397, 438]]
+    computado: [{"txt": "", "color": "rgb(0, 0, 0)", "fontWeight": "300", "fontSize": "44.5px", "rect": [850, 389, 1275, 441]}, {"txt": "2", "color": "rgb(246, 102, 2)", "fontWeight": "600", "fontSize": "44.5px", "rect": [850, 389, 876.3, 441]}, {"txt": "galões de 3,6 L", "color": "rgb(0, 0, 0)", "fontWeight": "300", "fontSize": "44.5px", "rect": [890.3, 389, 1200.9, 441]}]
+    conclusão: confere com o escrito
+- T1-S07-L5 [confere] esperado: linha da seleção #666666, 9 px, y 450 a 462
+    captura: [851, 1073, 450, 462]
+    M1: [851, 1072, 450, 462]
+    computado: [{"txt": "Fosco Sempre Limpo · 2 demãos", "color": "rgb(102, 102, 102)", "fontSize": "14px"}]
+    conclusão: confere com o escrito
+- T1-S07-L6 [confere] esperado: Área das paredes, Porta e janela, Área a pintar, Tinta necessária; linhas 1 px #e8e8e8 em y 486, 565, 636, 687, 758, x 850 a 1274
+    captura: [[486, 486], [565, 565], [636, 636], [687, 687], [758, 758]]
+    M1: [[486, 486], [565, 565], [636, 636], [687, 687], [758, 758]]
+    conclusão: confere com o escrito
+- T1-S07-L7 [confere] esperado: subtextos 14,00 m × 2,70 m; descontadas da área; Área a pintar sem; 10 m² por litro, por demão
+    captura: null
+    computado: "Resultado\n\n2 galões de 3,6 L\n\nFosco Sempre Limpo · 2 demãos\n\nÁrea das paredes\n14,00 m × 2,70 m\n37,80 m²\nPorta e janela\ndescontadas da área\n2,88 m²\nÁrea a pintar\n34,92 m²\nTinta necessária\n10 m² por litro, por demão\n6,984 L\nCusto estimado\nR$ 379,80\n\n2 galões de R$ 189,90. Sobram 0,216 L."
+    conclusão: confere com o escrito
+- T1-S07-L8 [confere] esperado: rótulos #333333 10 px (P de Porta y 586 a 595); subtextos #666666 9 px
+    captura: [851, 858, 587, 596]
+    M1: [851, 857, 586, 595]
+    computado: [{"txt": "", "color": "rgb(0, 0, 0)", "fontSize": "16px", "fontWeight": "400"}, {"txt": "", "color": "rgb(0, 0, 0)", "fontSize": "16px", "fontWeight": "400"}, {"txt": "", "color": "rgb(0, 0, 0)", "fontSize": "16px", "fontWeight": "400"}, {"txt": "Área das paredes", "color": "rgb(51, 51, 51)", "fontSize": "15px", "fontWeight": "400"}, {"txt": "14,00 m × 2,70 m", "color": "rgb(102, 102, 102)", "fontSize": "13px", "fontWeight": "400"}, {"txt": "37,80 m²", "color": "rgb(0, 0, 0)", "fontSize": "15px"
+    conclusão: confere com o escrito
+- T1-S07-L9 [confere] esperado: valores à direita em x 1274, #000000, peso maior, 11 px; 37,80 m², 2,88 m², 34,92 m², 6,984 L
+    captura: [1274, 1274, 1274, 1274]
+    M1: [1274, 1274, 1274, 1274]
+    conclusão: confere com o escrito
+- T1-S07-L10 [DIFERE] esperado: 2 px #000000 em y 771 a 772, x 850 a 1274
+    captura: [[[772, 773]], []]
+    M1: [[[771, 772]], [[850, 1274]]]
+    conclusão: linha sem suavização: o traço preto está em y 772 e 773 na captura (coluna x 1000: #f7f7f7 em 771, #000000 em 772 e 773); o escrito e M1 têm y 771 e 772; a largura x 850 a 1274 confere na linha 772
+- T1-S07-L11 [confere] esperado: Custo estimado #000000 peso maior 11 px y 810 a 820; R$ 379,80 até x 1273, 20 px, y 802 a 821
+    captura: [[810, 820], [1273, 803, 824]]
+    M1: [[810, 820], [1273, 802, 824]]
+    computado: [{"txt": "Custo estimado", "color": "rgb(0, 0, 0)", "fontWeight": "600", "fontSize": "15px"}, {"txt": "R$ 379,80", "color": "rgb(0, 0, 0)", "fontWeight": "600", "fontSize": "28px"}]
+    conclusão: texto: medida pela caixa dos pixels do glifo; a da captura e a do Material M1 pelo mesmo método diferem em até 1 px (borda do glifo suavizada), dentro da precisão da medida; a caixa do valor inclui o $, que desce abaixo dos algarismos: y 803 a 824 na captura e 802 a 824 em M1; termina em x 1273 nos dois
+- T1-S07-L12 [confere] esperado: 2 galões de R$ 189,90. Sobram 0,216 L., #666666, 9 px, x 850, y 850 a 863
+    captura: [851, 1095, 851, 864]
+    M1: [850, 1095, 851, 863]
+    computado: [{"txt": "2 galões de R$ 189,90 . Sobram  .", "color": "rgb(102, 102, 102)", "fontSize": "13px"}, {"txt": "0,216 L", "color": "rgb(102, 102, 102)", "fontSize": "13px"}]
+    conclusão: confere com o escrito
+- T1-S07-L13 [confere] esperado: nenhum aviso, ícone ou botão no painel
+    captura: null
+    computado: ["span.cabecalho__contato", "span.navegacao__item navegacao__item--ativo", "h2.painel__titulo", "div.painel__valores", "p.destaque", "span.destaque__numero", "span.destaque__texto", "p.selecao", "dl.itens", "div.item", "dt.item__rotulos", "span.item__rotulo", "span.item__sub", "dd.item__valor", "div.item", "dt.item__rotulos", "span.item__rotulo", "span.item__sub", "dd.item__valor", "div.item", "dt.item__rotulos", "span.item__rotulo", "dd.item__valor", "div.item", "dt.item__rotulos", "span.item__
+    conclusão: confere com o escrito
+- T1-S07-L14 [confere] esperado: com 1 demão: Fosco Sempre Limpo · 1 demão, 1 galão de 3,6 L, 1 galão de R$ 189,90. Sobram 0,108 L.; com 2: como M1
+    captura: null
+    computado: {"1_demao": "Resultado\n\n1 galão de 3,6 L\n\nFosco Sempre Limpo · 1 demão\n\nÁrea das paredes\n14,00 m × 2,70 m\n37,80 m²\nPorta e janela\ndescontadas da área\n2,88 m²\nÁrea a pintar\n34,92 m²\nTinta necessária\n10 m² por litro, por demão\n3,492 L\nCusto estimado\nR$ 189,90\n\n1 galão de R$ 189,90. Sobram 0,108 L.", "2_demaos": "Resultado\n\n2 galões de 3,6 L\n\nFosco Sempre Limpo · 2 demãos\n\nÁrea das paredes\n14,00 m × 2,70 m\n37,80 m²\nPorta e janela\ndescontadas da área\n2,88 m²\nÁrea a pi
+    conclusão: confere com o escrito
+- T1-S08-L1 [confere] esperado: #ffffff em toda a largura até y 1159; página 1160 px
+    captura: 0
+    M1: 0
+    computado: {"scrollHeight": 1160, "scrollWidth": 1440}
+    conclusão: confere com o escrito
+- T1-S08-L2 [confere] esperado: nenhum rodapé, link ou texto abaixo do cartão e do painel
+    captura: null
+    computado: []
+    conclusão: confere com o escrito
