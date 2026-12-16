@@ -84,6 +84,32 @@
      "descricao": "Comando e trecho da saída da Fase 4 (CA3) e leituras dos passos"
     }
    ]
+  },
+  {
+   "caso": "CT4",
+   "caso_teste_id": "7a7082de-b3bb-4405-8435-1ff3d4261326",
+   "resultado": "aprovado",
+   "observado": "Teclas 1, 2, vírgula, 5, a, vírgula, 3, 4 no campo vazio: o valor passa por 1, 12, 12,, 12,5, fica 12,5 depois da letra a e da segunda vírgula, vai a 12,53 com o 3 e continua 12,53 depois do 4. Campo final 12,53. Teste da Fase 4 CA4 passou.",
+   "executado_em": "2026-12-16T21:53:42Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null,
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT4.png",
+     "descricao": "Campo Comprimento total das paredes com 12,53"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT4.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA4) e o valor do campo depois de cada tecla"
+    }
+   ]
   }
  ]
 }
