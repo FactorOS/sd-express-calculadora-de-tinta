@@ -208,6 +208,27 @@
    "criterio_ambiguo": false,
    "duvida_criterio": null,
    "defeito": null
+  },
+  {
+   "caso": "CT28",
+   "caso_teste_id": "cefa1e92-7f7c-4b9c-b679-3f7a5bed9a2a",
+   "resultado": "aprovado",
+   "observado": "A tela tem só seis campos de texto (Comprimento total e Altura das paredes, Largura e Altura da porta, Largura e Altura da janela, autocomplete off) e os botões Rende & Cobre Muito, Fosco Sempre Limpo, Toque Fosco Completo, 1, 2, 3 e LIMPAR: zero campos ou telas de login, zero campos de senha, e-mail, telefone ou dado pessoal. Preenchido 14,00 × 2,70, Toque Fosco Completo e 3 demãos (4 galões): depois de recarregar e depois de fechar a aba e abrir uma nova, a tela volta a paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos, painel com o pedido das paredes; localStorage e sessionStorage com 0 itens e nenhum cookie.",
+   "executado_em": "2026-12-16T22:37:41Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT28.txt",
+     "descricao": "Lista dos campos e botões da tela e as leituras depois de recarregar e depois de reabrir, com o trecho da saída da Fase 4 (CA22, CA23, CA24)"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
   }
  ]
 }
