@@ -1,0 +1,86 @@
+$ CHROMIUM_PATH=/usr/bin/chromium-browser npm run test:e2e
+commit: f1629c29d23df15816cd528c3d8bec7fdfdf9442
+saída completa: saidas/sd-express-calculadora-de-tinta-1.txt
+
+Trecho literal da saída da Fase 4 (CA1:):
+  ✓  11 [chromium] › e2e/resultado.spec.ts:28:1 › CA1: 14,00 e 2,70 nas paredes mostram área a pintar de 34,92 m², com porta e janela descontadas (771ms)
+  28 passed (14.4s)
+
+Passos no navegador (Chromium 1440x720, 2026-12-16T21:52:29Z):
+[
+ {
+  "acao": "abrir http://localhost:5173 (1440x720)",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "",
+    "Altura das paredes": "",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Suvinil\nFale com a gente\nProdutos\nCores\nIdeias de pintura\nCalculadora de tinta\n\nInício / Calculadora de tinta\n\nQuanto de tinta este cômodo precisa?\n\nInforme as paredes, a porta e a janela do cômodo. A calculadora mostra a área, os litros, os galões e o custo.\n\nMedidas do cômodo\nLinha de tinta\nRende & Cobre Muito\nFosco Sempre Limpo\nToque Fosco Completo\nDemãos\n1\n2\n3\nParedes\nComprimento total das paredes\nm\nAltura das paredes\nm\nPorta\nLargura da porta\nm\nAltura da porta\nm\nJanela\nLargura da janela\nm\nAltura da janela\nm\nLIMPAR\nResultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado."
+  }
+ },
+ {
+  "acao": "digitar 14,00 no comprimento total",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "14,00",
+    "Altura das paredes": "",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Suvinil\nFale com a gente\nProdutos\nCores\nIdeias de pintura\nCalculadora de tinta\n\nInício / Calculadora de tinta\n\nQuanto de tinta este cômodo precisa?\n\nInforme as paredes, a porta e a janela do cômodo. A calculadora mostra a área, os litros, os galões e o custo.\n\nMedidas do cômodo\nLinha de tinta\nRende & Cobre Muito\nFosco Sempre Limpo\nToque Fosco Completo\nDemãos\n1\n2\n3\nParedes\nComprimento total das paredes\nm\nAltura das paredes\nm\nPorta\nLargura da porta\nm\nAltura da porta\nm\nJanela\nLargura da janela\nm\nAltura da janela\nm\nLIMPAR\nResultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado."
+  }
+ },
+ {
+  "acao": "digitar 2,70 na altura",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "14,00",
+    "Altura das paredes": "2,70",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Início / Calculadora de tinta\n\nQuanto de tinta este cômodo precisa?\n\nInforme as paredes, a porta e a janela do cômodo. A calculadora mostra a área, os litros, os galões e o custo.\n\nMedidas do cômodo\nLinha de tinta\nRende & Cobre Muito\nFosco Sempre Limpo\nToque Fosco Completo\nDemãos\n1\n2\n3\nParedes\nComprimento total das paredes\nm\nAltura das paredes\nm\nPorta\nLargura da porta\nm\nAltura da porta\nm\nJanela\nLargura da janela\nm\nAltura da janela\nm\nLIMPAR\nResultado\n\n2 galões de 3,6 L\n\nFosco Sempre Limpo · 2 demãos\n\nÁrea das paredes\n14,00 m × 2,70 m\n37,80 m²\nPorta e janela\ndescontadas da área\n2,88 m²\nÁrea a pintar\n34,92 m²\nTinta necessária\n10 m² por litro, por demão\n6,984 L\nCusto estimado\nR$ 379,80\n\n2 galões de R$ 189,90. Sobram 0,216 L."
+  }
+ }
+]

@@ -1,0 +1,32 @@
+{
+ "lote": "L1",
+ "volta": 0,
+ "casos": [
+  {
+   "caso": "CT1",
+   "caso_teste_id": "7e0d731a-51c3-4dd7-aa8e-c34c392fee1f",
+   "resultado": "aprovado",
+   "observado": "Com 14,00 e 2,70 digitados, os campos das paredes mostram 14,00 e 2,70 e o painel Resultado mostra Área das paredes 37,80 m², Porta e janela 2,88 m² (descontadas da área) e Área a pintar 34,92 m². Teste da Fase 4 CA1 passou.",
+   "executado_em": "2026-12-16T21:52:29Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT1.png",
+     "descricao": "Campos das paredes com 14,00 e 2,70 e painel Resultado com 37,80 m², 2,88 m² e 34,92 m²"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT1.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA1) e leituras dos passos"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
+  }
+ ]
+}
