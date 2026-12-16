@@ -63,6 +63,37 @@
    "criterio_ambiguo": false,
    "duvida_criterio": null,
    "defeito": null
+  },
+  {
+   "caso": "CT10",
+   "caso_teste_id": "ce511414-83a9-4b87-b926-34b1004e89bb",
+   "resultado": "aprovado",
+   "observado": "Com 14,00 e 2,70 e porta e janela de abertura: Área das paredes 37,80 m² (14,00 m × 2,70 m), Porta e janela 2,88 m², Área a pintar 34,92 m². Teste da Fase 4 CA10 passou.",
+   "executado_em": "2026-12-16T22:29:42Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT10.png",
+     "descricao": "Painel Resultado com 14,00 × 2,70: Área das paredes 37,80 m², Porta e janela 2,88 m², Área a pintar 34,92 m²"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H12/CT10-q02.png",
+     "descricao": "Só o comprimento 14,00: o painel ainda pede as paredes"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT10.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA10) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
   }
  ]
 }
