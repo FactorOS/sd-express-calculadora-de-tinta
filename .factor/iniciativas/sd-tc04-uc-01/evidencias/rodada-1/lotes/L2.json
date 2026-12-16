@@ -265,6 +265,32 @@
    "criterio_ambiguo": false,
    "duvida_criterio": null,
    "defeito": null
+  },
+  {
+   "caso": "CT17",
+   "caso_teste_id": "2d16abb2-340b-402f-b83a-30f6ad9a45d9",
+   "resultado": "aprovado",
+   "observado": "Na janela nova, com as paredes vazias, o painel mostra só Resultado e a mensagem Informe o comprimento total e a altura das paredes para ver o resultado.; nenhum galão, área, tinta, custo ou sobra. Teste da Fase 4 CA17 passou.",
+   "executado_em": "2026-12-16T22:29:54Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT17.png",
+     "descricao": "Painel Resultado na abertura, só com a mensagem pedindo as paredes"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT17.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA17) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
   }
  ]
 }

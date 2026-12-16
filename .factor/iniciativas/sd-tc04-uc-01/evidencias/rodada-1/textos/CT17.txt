@@ -1,0 +1,52 @@
+$ CHROMIUM_PATH=/usr/bin/chromium-browser npm run test:e2e
+commit: f1629c29d23df15816cd528c3d8bec7fdfdf9442
+saída completa: saidas/sd-express-calculadora-de-tinta-1.txt
+
+Trecho literal da saída da Fase 4 (CA17:):
+  ✓  21 [chromium] › e2e/resultado.spec.ts:131:1 › CA17: ao abrir, com paredes vazias, nenhum valor aparece e a tela pede as paredes (522ms)
+  28 passed (14.4s)
+
+Passos no navegador (Chromium 1440x720, 2026-12-16T22:29:54Z):
+[
+ {
+  "acao": "abrir http://localhost:5173 numa janela nova (1440x720), paredes vazias",
+  "quadro": "quadros/H17/CT17-q01.png",
+  "estado": {
+   "campos": {
+    "Comprimento total das paredes": "",
+    "Altura das paredes": "",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "linhas_oferecidas": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo"
+   ],
+   "linha_marcada": [
+    "Fosco Sempre Limpo"
+   ],
+   "demaos_oferecidas": [
+    "1",
+    "2",
+    "3"
+   ],
+   "demaos_marcadas": [
+    "2"
+   ],
+   "painel_resultado": "Resultado\n\nInforme o comprimento total e a altura das paredes para ver o resultado.",
+   "botoes_na_tela": [
+    "Rende & Cobre Muito",
+    "Fosco Sempre Limpo",
+    "Toque Fosco Completo",
+    "1",
+    "2",
+    "3",
+    "LIMPAR"
+   ],
+   "botoes_calcular": 0
+  }
+ }
+]
