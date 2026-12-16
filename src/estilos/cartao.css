@@ -127,10 +127,10 @@
 
 .campo__unidade {
   position: absolute;
-  right: 14px;
+  right: 13px;
   top: 50%;
   transform: translateY(-50%);
-  font-size: 15px;
+  font-size: 14px;
   line-height: 1;
   color: var(--texto-claro);
   pointer-events: none;

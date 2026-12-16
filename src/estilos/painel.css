@@ -22,7 +22,7 @@
 }
 
 .destaque {
-  margin-top: 22px;
+  margin-top: 19px;
   font-size: 44.5px;
   line-height: 52px;
   font-weight: 300;
@@ -36,7 +36,7 @@
 }
 
 .selecao {
-  margin-top: 1px;
+  margin-top: 4px;
   font-size: 14px;
   line-height: 20px;
   color: var(--texto-medio);
