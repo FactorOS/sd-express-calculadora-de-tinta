@@ -239,6 +239,32 @@
    "criterio_ambiguo": false,
    "duvida_criterio": null,
    "defeito": null
+  },
+  {
+   "caso": "CT16",
+   "caso_teste_id": "844e8000-b7a0-44e8-8636-ec06e698f180",
+   "resultado": "aprovado",
+   "observado": "Com 14,00 e 2,70: Área das paredes 37,80 m², Porta e janela 2,88 m², Área a pintar 34,92 m², Tinta necessária 6,984 L, Custo estimado R$ 379,80, detalhe Sobram 0,216 L: vírgula decimal em todos, áreas com 2 casas e m², litros com 3 casas e L, custo com R$ e 2 casas. Teste da Fase 4 CA16 passou.",
+   "executado_em": "2026-12-16T22:29:52Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT16.png",
+     "descricao": "Painel Resultado com 37,80 m², 2,88 m², 34,92 m², 6,984 L, R$ 379,80 e Sobram 0,216 L"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT16.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA16) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
   }
  ]
 }
