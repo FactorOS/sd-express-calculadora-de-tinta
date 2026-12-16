@@ -125,6 +125,37 @@
    "criterio_ambiguo": false,
    "duvida_criterio": null,
    "defeito": null
+  },
+  {
+   "caso": "CT23",
+   "caso_teste_id": "49f0790c-6c73-4a45-ad2f-1d80d93758f9",
+   "resultado": "aprovado",
+   "observado": "Antes de fechar a aba: 14,00 × 2,70, Toque Fosco Completo e 3 demãos, painel com 4 galões de 3,6 L. Na aba nova da mesma janela: paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos, painel só com o pedido das paredes; nenhum valor informado reapareceu. Teste da Fase 4 CA23 passou.",
+   "executado_em": "2026-12-16T22:36:18Z",
+   "repositorio_id": "080e8d85-803b-42e3-a7eb-c7f82c5d48e0",
+   "pull_request_id": "66420bcd-7c7c-4cf4-8e8c-eec5e06e1f73",
+   "commit": "f1629c29d23df15816cd528c3d8bec7fdfdf9442",
+   "evidencias": [
+    {
+     "tipo": "print",
+     "caminho": "prints/CT23.png",
+     "descricao": "Aba nova depois de fechar a anterior: paredes vazias, Fosco Sempre Limpo e 2 demãos, painel com o pedido das paredes"
+    },
+    {
+     "tipo": "print",
+     "caminho": "quadros/H20/CT23-q03.png",
+     "descricao": "Antes: 14,00 × 2,70, Toque Fosco Completo e 3 demãos, com 4 galões"
+    },
+    {
+     "tipo": "texto",
+     "caminho": "textos/CT23.txt",
+     "descricao": "Comando e trecho da saída da Fase 4 (CA23) e o estado da tela lido em cada passo"
+    }
+   ],
+   "motivo_bloqueio": null,
+   "criterio_ambiguo": false,
+   "duvida_criterio": null,
+   "defeito": null
   }
  ]
 }
